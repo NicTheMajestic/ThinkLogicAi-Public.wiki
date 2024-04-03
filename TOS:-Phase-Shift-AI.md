@@ -1,0 +1,58 @@
+# *Description*
+
+Classifying stock time series data is a challenging task in financial analysis, primarily due to the random and switching nature of market trends. The unpredictability of stock price movements makes it difficult to discern meaningful patterns, leading to less accurate predictions and unreliable trading signals. To address this problem, this research paper explores the application of the K-means clustering algorithm in classifying stock time series data using three widely used technical indicators: Relative Strength Index (RSI), Commodity Channel Index (CCI), and Average Directional Index (ADX).
+
+The random and switching behavior of stock time series data introduces uncertainty, requiring more sophisticated approaches for accurate classification. By leveraging the K-means clustering algorithm’s ability to identify distinct groups and patterns within data, along with the informative insights provided by RSI, CCI, and ADX indicators, we aim to develop a robust framework for capturing dynamic shifts in market trends. The outcomes of this research have the potential to significantly contribute to financial analysis and trading strategies, enabling investors, traders, and financial professionals to make more informed decisions based on reliable classification of stock time series data.
+
+# **Algorithm Description**
+The K-Means algorithm is a clustering technique used in machine learning to partition a dataset into distinct groups, or clusters, based on similarity. It works by iteratively assigning data points to the nearest cluster centroid and then updating the centroids to the mean of the data points assigned to each cluster. This process continues until the centroids no longer change significantly or a specified number of iterations is reached. The result is a set of clusters where data points within the same cluster are more similar to each other than to those in other clusters, enabling pattern recognition and data segmentation for various analytical tasks.
+
+### **K-means Distance Metrics**
+
+**1. Euclidean Distance**
+
++ Simplicity and Intuitiveness: Euclidean distance is straightforward and easy to understand. It measures the straight-line distance between two points in a multidimensional space, which aligns with our intuitive understanding of distance in Euclidean geometry.
+
++ Euclidean Distance = $\sqrt{{(x_2 - x_1)^2 + (y_2 - y_1)^2 + \ldots + (z_2 - z_1)^2}}$
+
+**2. Lorentzian Distance**
+
++ Suitable for Non-Euclidean Spaces: The Lorentzian distance is particularly useful in non-Euclidean spaces, such as hyperbolic geometry or space time in physics. Unlike the Euclidean distance, which assumes a flat geometry, the Lorentzian distance accounts for the curvature or hyperbolic nature of the space. It allows for accurate distance calculations in these specialized spaces.
+
++ Lorentzian Distance = $\log(1 + |x_2 - x_1| + |y_2 - y_1| + \ldots + |z_2 - z_1|)$
+
+# User Inputs
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_phase_shift.JPG" 
+        width="600"
+        height="400"  />
+</p>
+
+### **train bar amount**
+The amount of training data to estimate the clusters on.  Since most of this data are stationary, our main concern here is to include enough types of markets in the data.  Sideways markets, major down trends and uptrends.  Usually selecting more training data is better.
+
+### **distance type**
+This setting is the method used for the distance metric to each cluster.  The user can choose between Lorentzian distance or between Euclidean distance.  It is the developers preference for Euclidean distance, however the user can try both to see if the algorithm detects price changes quicker.
+
+### **show testing**
+When set to yes, this will produce a vertical green dotted line on the chart labeled "TEST START".  All data before this line was used to train the K means model and all data after this shows how the classifier for phase shifts works in real time.  
+
+### **rsi lookback**
+This is the input for the RSI (relative Strength index) indicator.  A good setting for this is 20.
+
+### **cci lookback**
+This is the input for the CCI (Commodity Channel Index) indicator.  A good setting for this is 20.
+
+### **adx lookback**
+This is the input for the ADX (Average Directional Index) indicator. A good setting for this is 20.
+
+### **centroid policy**
+The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, the user wants to choose one and look at the resulting output in the chart to the desired colors.  Typically, the user would want to choose once policy and align green classification bars with uptrends and red classification bars with downtrend.
+
+
+
+
+
+
+
