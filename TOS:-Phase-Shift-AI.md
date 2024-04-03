@@ -47,6 +47,9 @@ This is the input for the CCI (Commodity Channel Index) indicator.  A good setti
 ### **adx lookback**
 This is the input for the ADX (Average Directional Index) indicator. A good setting for this is 20.
 
+### **z norm**
+Normalize inputs to a z score with the lookback length in the amount of each indicators lookback.
+
 ### **centroid policy**
 The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, the user wants to choose one and look at the resulting output in the chart to the desired colors.  Typically, the user would want to choose once policy and align green classification bars with uptrends and red classification bars with downtrend.
 
