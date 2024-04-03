@@ -52,7 +52,7 @@ The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, t
 
 # *Chart Settings*
 This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
-![](https://github.com/bigworm32/ThinkLogic-AI/blob/main/images/bar_error.JPG)\
+![](https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG)\
 Then the user must increase the bar number or reduce the training amount.  This error can be overcome in the following ways:
 + The user can increase the training bar number by increasing the number of bar on the char by clicking on the time frame setup and increasing the time interval. See below:
 <p align="center">
