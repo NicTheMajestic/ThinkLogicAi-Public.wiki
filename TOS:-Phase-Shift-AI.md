@@ -50,6 +50,26 @@ This is the input for the ADX (Average Directional Index) indicator. A good sett
 ### **centroid policy**
 The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, the user wants to choose one and look at the resulting output in the chart to the desired colors.  Typically, the user would want to choose once policy and align green classification bars with uptrends and red classification bars with downtrend.
 
+# *Chart Settings*
+This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
+![](https://github.com/bigworm32/ThinkLogic-AI/blob/main/images/bar_error.JPG)\
+Then the user must increase the bar number or reduce the training amount.  This error can be overcome in the following ways:
++ The user can increase the training bar number by increasing the number of bar on the char by clicking on the time frame setup and increasing the time interval. See below:
+<p align="center">
+<img src="https://github.com/bigworm32/ThinkLogic-AI/blob/main/images/chart_setting_1.png" 
+        width="1200" 
+        height="400" />
+</p>
+<p align="center">
+<img src="https://github.com/bigworm32/ThinkLogic-AI/blob/main/images/chart_setting_2.png" 
+        width="400" 
+        height="600" />
+</p>
+
++ The user can also just decrease the train number in user settings.
+
+
+
 
 
 
