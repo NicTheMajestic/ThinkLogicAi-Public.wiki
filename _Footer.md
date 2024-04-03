@@ -1,1 +1,1 @@
-[ThinkLogicAi.Net](ThinkLogicAi.Net)
+[ThinkLogicAi.Net](http://ThinkLogicAi.Net) All rights reserved.
