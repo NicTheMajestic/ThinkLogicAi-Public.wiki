@@ -24,7 +24,7 @@ The K-Means algorithm is a clustering technique used in machine learning to part
 # User Inputs
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_phase_shift.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_phase_shift_2.JPG" 
         width="600"
         height="400"  />
 </p>
