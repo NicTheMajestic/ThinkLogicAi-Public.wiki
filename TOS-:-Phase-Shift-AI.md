@@ -71,6 +71,8 @@ Then the user must increase the bar number or reduce the training amount.  This 
 
 + The user can also just decrease the train number in user settings.
 
+# **Usage**
+
 
 
 
