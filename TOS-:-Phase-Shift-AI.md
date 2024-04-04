@@ -118,7 +118,7 @@ Then the user must increase the bar number or reduce the training amount.  This 
 **Example 1**
 
 In this example the trader would enter at the yellow arrow on a phase change inside the support and resistance cluster zone.  A stop would be placed at the bottom of the cluster with a target above to the next cluster
----
+
 
 
 <p align="center">
