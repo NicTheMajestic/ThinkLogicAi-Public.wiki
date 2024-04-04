@@ -106,9 +106,7 @@ Then the user must increase the bar number or reduce the training amount.  This 
      - Red clusters signify decreasing prices, indicating a potential opportunity for profit in short trades.
      - Moreover, confirm the red cluster alignment with resistance levels for further validation before entering short positions.
 
-## **Example 1**
 
-In this example the trader would enter at the yellow arrow on a phase change inside the support and resistance cluster zone.  A stop would be placed at the bottom of the cluster with a target above to the next cluster
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/use_phase_1.png" 
@@ -116,5 +114,9 @@ In this example the trader would enter at the yellow arrow on a phase change ins
         height="600" />
 </p>
 <p align="center">
+
+**Example 1**
+
+In this example the trader would enter at the yellow arrow on a phase change inside the support and resistance cluster zone.  A stop would be placed at the bottom of the cluster with a target above to the next cluster
 
 
