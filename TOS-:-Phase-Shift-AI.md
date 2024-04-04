@@ -110,8 +110,8 @@ Then the user must increase the bar number or reduce the training amount.  This 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/use_phase_1.png" 
-        width="1200" 
-        height="600" />
+        width="1000" 
+        height="800" />
 </p>
 <p align="center">
 
