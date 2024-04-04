@@ -1,7 +1,5 @@
 # *Description*
 
-Certainly, here's the refined version with the additional point:
-
 K-means clustering applied to technical indicators like ADX, RSI, and CCI in technical analysis aids in identifying upward and downward shifts in market phases.
 
 1. **Market Phases Identification**: Traders use K-means clustering on ADX, RSI, and CCI to categorize market data into distinct clusters representing upward and downward phases. These phases typically denote trends or changes in market momentum.
