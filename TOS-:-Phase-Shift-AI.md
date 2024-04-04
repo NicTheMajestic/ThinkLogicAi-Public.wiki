@@ -80,7 +80,24 @@ Then the user must increase the bar number or reduce the training amount.  This 
 
 # **Usage**
 
+### Step 1: Settings Preparation
+1. **User Input for Cluster Colors**:
+   - The user specifies which color corresponds to the up (uptrend) cluster and which color corresponds to the down (downtrend) cluster.
+   - For instance, the user can input "green" for the uptrend cluster and "red" for the downtrend cluster.
 
+### Step 2: Instructions on Usage
+1. **Usage Instructions**:
+   - **Going Long on a Phase Switch to Green**:
+     - When the cluster switches to green (uptrend), it indicates an upward phase in the market.
+     - Traders may consider opening long positions or maintaining existing long positions during this phase.
+     - Green clusters suggest increasing prices, reflecting a potential opportunity for profit in long trades.
+     - Additionally, confirm the green cluster alignment with support levels for added confirmation before entering long positions.
+   
+   - **Going Short on a Phase Switch to Red**:
+     - Conversely, when the cluster switches to red (downtrend), it signals a downward phase in the market.
+     - Traders may contemplate opening short positions or closing existing long positions during this phase.
+     - Red clusters signify decreasing prices, indicating a potential opportunity for profit in short trades.
+     - Moreover, confirm the red cluster alignment with resistance levels for further validation before entering short positions.
 
 
 
