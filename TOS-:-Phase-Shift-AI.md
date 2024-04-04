@@ -120,3 +120,15 @@ Then the user must increase the bar number or reduce the training amount.  This 
 In this example the trader would enter at the yellow arrow on a phase change inside the support and resistance cluster zone.  A stop would be placed at the bottom of the cluster with a target above to the next cluster
 
 
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/use_phase_2_tgt.png" 
+        width="1000" 
+        height="800" />
+</p>
+<p align="center">
+
+**Example 2**
+In this example there are a few trades one can do however we point out one in particular for /ES futures on the 5 minute chart.  The trader could have taken a short entry at the yellow arrow where a phase shift occurs at the bottom of a support cluster.  A stop could be placed at the red arrow or a stop could be placed at the cluster center.  This picture gives the trader 3 clear targets to exit or to drag a stop.
+
+
