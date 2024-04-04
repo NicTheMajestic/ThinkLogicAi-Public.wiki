@@ -37,10 +37,12 @@ The K-Means algorithm is a clustering technique used in machine learning to part
 </p>
 
 ### **train bar amount**
-The amount of training data to estimate the clusters on.  Since most of this data are stationary, our main concern here is to include enough types of markets in the data.  Sideways markets, major down trends and uptrends.  Usually selecting more training data is better.
+- The amount of training data to estimate the clusters on.  Since most of this data are stationary, our main concern here is to include enough types of 
+ markets in the data.  Sideways markets, major down trends and uptrends.  Usually selecting more training data is better.
 
 ### **distance type**
-This setting is the method used for the distance metric to each cluster.  The user can choose between Lorentzian distance or between Euclidean distance.  It is the developers preference for Euclidean distance, however the user can try both to see if the algorithm detects price changes quicker.
+- This setting is the method used for the distance metric to each cluster.  The user can choose between Lorentzian distance or between Euclidean 
+  distance.  It is the developers preference for Euclidean distance, however the user can try both to see if the algorithm detects price changes quicker.
 
 ### **show testing**
 When set to yes, this will produce a vertical green dotted line on the chart labeled "TEST START".  All data before this line was used to train the K means model and all data after this shows how the classifier for phase shifts works in real time.  
