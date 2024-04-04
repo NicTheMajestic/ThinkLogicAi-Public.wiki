@@ -45,25 +45,29 @@ The K-Means algorithm is a clustering technique used in machine learning to part
   distance.  It is the developers preference for Euclidean distance, however the user can try both to see if the algorithm detects price changes quicker.
 
 ### **show testing**
-When set to yes, this will produce a vertical green dotted line on the chart labeled "TEST START".  All data before this line was used to train the K means model and all data after this shows how the classifier for phase shifts works in real time.  
+- When set to yes, this will produce a vertical green dotted line on the chart labeled "TEST START".  All data before this line was used to train the K 
+  means model and all data after this shows how the classifier for phase shifts works in real time.  
 
 ### **rsi lookback**
-This is the input for the RSI (relative Strength index) indicator.  A good setting for this is 20.
+- This is the input for the RSI (relative Strength index) indicator.  A good setting for this is 20.
 
 ### **cci lookback**
-This is the input for the CCI (Commodity Channel Index) indicator.  A good setting for this is 20.
+- This is the input for the CCI (Commodity Channel Index) indicator.  A good setting for this is 20.
 
 ### **adx lookback**
-This is the input for the ADX (Average Directional Index) indicator. A good setting for this is 20.
+- This is the input for the ADX (Average Directional Index) indicator. A good setting for this is 20.
 
 ### **z norm**
-Normalize inputs to a z score with the lookback length in the amount of each indicators lookback.
+- Normalize inputs to a z score with the lookback length in the amount of each indicators lookback.
 
 ### **centroid policy**
-The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, the user wants to choose one and look at the resulting output in the chart to the desired colors.  Typically, the user would want to choose once policy and align green classification bars with uptrends and red classification bars with downtrend.
+- The user can choose from *Policy_1* or *Policy_2*.  To select the correct one, the user wants to choose one and look at the resulting output in the 
+  chart to the desired colors.  Typically, the user would want to choose once policy and align green classification bars with uptrends and red 
+  classification bars with downtrend.
 
 # *Chart Settings*
 This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
+
 ![](https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG)\
 Then the user must increase the bar number or reduce the training amount.  This error can be overcome in the following ways:
 + The user can increase the training bar number by increasing the number of bar on the char by clicking on the time frame setup and increasing the time interval. See below:
