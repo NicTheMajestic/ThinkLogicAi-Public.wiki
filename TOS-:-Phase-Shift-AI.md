@@ -106,6 +106,7 @@ Then the user must increase the bar number or reduce the training amount.  This 
      - Red clusters signify decreasing prices, indicating a potential opportunity for profit in short trades.
      - Moreover, confirm the red cluster alignment with resistance levels for further validation before entering short positions.
 
+## **Example **
 
 
 
