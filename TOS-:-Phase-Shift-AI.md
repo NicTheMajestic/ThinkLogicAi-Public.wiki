@@ -83,7 +83,8 @@ Then the user must increase the bar number or reduce the training amount.  This 
 ### Step 1: Settings Preparation
 1. **User Input for Cluster Colors**:
    - The user specifies which color corresponds to the up (uptrend) cluster and which color corresponds to the down (downtrend) cluster.
-   - For instance, the user can input "green" for the uptrend cluster and "red" for the downtrend cluster.
+   - To do this the user will open the settings and scroll down to centroid policy.  The user will toggle between Policy_1 and Policy 2 to align the c 
+     correct color with what price is doing.
 
 ### Step 2: Instructions on Usage
 1. **Usage Instructions**:
