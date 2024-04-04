@@ -128,7 +128,10 @@ In this example the trader would enter at the yellow arrow on a phase change ins
 </p>
 <p align="center">
 
+
+
 **Example 2**
+
 In this example there are a few trades one can do however we point out one in particular for /ES futures on the 5 minute chart.  The trader could have taken a short entry at the yellow arrow where a phase shift occurs at the bottom of a support cluster.  A stop could be placed at the red arrow or a stop could be placed at the cluster center.  This picture gives the trader 3 clear targets to exit or to drag a stop.
 
 
