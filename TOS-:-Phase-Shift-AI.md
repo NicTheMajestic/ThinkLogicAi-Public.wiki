@@ -123,8 +123,8 @@ In this example the trader would enter at the yellow arrow on a phase change ins
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/use_phase_2_tgt.png" 
-        width="800" 
-        height="800" />
+        width="600" 
+        height="1000" />
 </p>
 <p align="center">
 
