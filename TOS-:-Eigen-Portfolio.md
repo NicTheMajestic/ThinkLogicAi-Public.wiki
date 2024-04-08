@@ -13,3 +13,7 @@ Both eigenvectors undergo normalization to ensure unit length, effectively trans
 Moreover, the user is given the opportunity to select the eigenvector for portfolio allocation based on its performance using either a modified Sharpe ratio or overall mean return. The algorithm calculates the performance metrics for portfolios constructed using each eigenvector and selects the one with the better performance according to the user's choice of metric. Subsequently, the algorithm allocates the entire portfolio to the chosen eigenvector, ensuring that the absolute weighting sums to one.
 
 By incorporating the user's choice of matrix analysis, eigenvector selection based on portfolio performance, and weighting strategy, the algorithm provides flexibility in portfolio optimization, catering to varying investment preferences and objectives.
+
+Below is an example of what eigenvectors are.  Principal components is just the data projected onto eigenvectors.  Below 
+
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_explain.png
