@@ -27,12 +27,12 @@ Below is an example of what eigenvectors are.  Principal components is just the 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_input_1.JPG" 
-        width="600" 
-        height="500" />
+        width="700" 
+        height="600" />
 </p>
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_eigen_2.JPG" 
-        width="400" 
-        height="200" />
+        width="500" 
+        height="300" />
 </p>
 
