@@ -26,7 +26,13 @@ Below is an example of what eigenvectors are.  Principal components is just the 
 # *User Inputs*
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_kmean_sr.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_input_1.JPG" 
         width="600" 
         height="250" />
 </p>
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_input_2.JPG" 
+        width="600" 
+        height="250" />
+</p>
+
