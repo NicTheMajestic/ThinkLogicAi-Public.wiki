@@ -27,8 +27,8 @@ Below is an example of what eigenvectors are.  Principal components is just the 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_input_1.JPG" 
-        width="800" 
-        height="300" />
+        width="400" 
+        height="1000" />
 </p>
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_eigen_2.JPG" 
