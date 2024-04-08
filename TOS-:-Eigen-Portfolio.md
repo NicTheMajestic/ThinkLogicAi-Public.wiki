@@ -31,7 +31,7 @@ Below is an example of what eigenvectors are.  Principal components is just the 
         height="250" />
 </p>
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_input_2.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/input_eigen_2.JPG" 
         width="600" 
         height="250" />
 </p>
