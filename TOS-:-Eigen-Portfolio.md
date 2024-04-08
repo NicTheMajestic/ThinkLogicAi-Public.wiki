@@ -14,6 +14,9 @@ Moreover, the user is given the opportunity to select the eigenvector for portfo
 
 By incorporating the user's choice of matrix analysis, eigenvector selection based on portfolio performance, and weighting strategy, the algorithm provides flexibility in portfolio optimization, catering to varying investment preferences and objectives.
 
-Below is an example of what eigenvectors are.  Principal components is just the data projected onto eigenvectors.  Below 
+Below is an example of what eigenvectors are.  Principal components is just the data projected onto eigenvectors.  Below, we can see that the first eigenvector (PC 1) shows this vector has the most variance.  The second Eigenvector (PC 2) is orthogonal to the second vector and shows the second most variance.
 
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_explain.png
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_explain.png" 
+        width="1200" 
+        height="400" />
+</p>
