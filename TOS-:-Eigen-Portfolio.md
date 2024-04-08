@@ -16,6 +16,7 @@ By incorporating the user's choice of matrix analysis, eigenvector selection bas
 
 Below is an example of what eigenvectors are.  Principal components is just the data projected onto eigenvectors.  Below, we can see that the first eigenvector (PC 1) shows this vector has the most variance.  The second Eigenvector (PC 2) is orthogonal to the second vector and shows the second most variance.
 
+
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_explain.png" 
         width="800" 
         height="400" />
