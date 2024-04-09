@@ -36,3 +36,51 @@ Below is an example of what eigenvectors are.  Principal components is just the 
         height="300" />
 </p>
 
+### *Lookback*
+The amount of bars used to calculate the covariance/correlation matrix when computing the eigenvectors and eigenvalues.  
+
+### *iterate*
+The amount of iterations to compute eigenvectors.  This should be set to 20.
+
+### *Show Vector*
+Show the un-normalized eigenvectors, both 1 and 2, in the label.  The user does not need to use this, its more for developers.
+
+### *Show Weighting*
+If you are adjusting your portfolio weighting to eigen portfolio 1 or 2, then this needs to be set to yes.  The labels will appear for the weighting for each stock.
+
+### *Eigen Rotate Length*
+The lookback length when optimizing to choose between weighting on vector 1 or vector 2.
+
+### *Show Mod Sharpe*
+This will produce a label for eigen portfolio 1, 2, optimal, and the base index if set to yes.  The Sharpe ratio is a daily Sharpe ratio but does not use a risk free rate.  The user can use this to compare each portfolios.
+
+### *Show Vector Choice*
+This will show a cloud on the chart when the optimal eigen portfolio switches from eigen portfolio 1 to number 2.  Green is the first eigen portfolio which is seen as directly correlated with the overall market movement.  A red cloud indicates eigen portfolio 2 weighting and this is seen as uncorrelated with the first eigen portfolio and uncorrelated with market movements.
+
+### *Display Check*
+This will display a label that shows if eigen vector 1 and eigenvector 2 are orthogonal.  The basic user does not need this however a developer or someone with deeper knowledge will want to ensure that both vectors are orthogonal to one another.
+
+### *Plot Port 1*
+Will plot the cumulative returns of eigen portfolio 1
+
+### *Plot Port 2*
+Will plot the cumulative returns of eigen portfolio 2
+
+### *Plot Optimal*
+plot the optimized eigen portfolio (an alternating weighting between eigen portfolio 1 and 2) cumulative returns.
+
+### *Plot Idx*
+plot the cumulative returns for the base index.
+
+### *Optimize*
+The optimization method which uses **Eigen Rotate Length** input lookback to optimize on.  The user can choose from these 3 methods:
++ **Mean Return**
+Chooses the eigen portfolio with the highest average returns.
+
++ **Modified Sharpe**
+Chooses the eigen portfolio with the highest modified sharpe ratio.
+
++ **Cum Sum**
+Chooses the eigen portfolio with the highest cumulative returns.
+
+
