@@ -52,7 +52,7 @@ If you are adjusting your portfolio weighting to eigen portfolio 1 or 2, then th
 The lookback length when optimizing to choose between weighting on vector 1 or vector 2.
 
 ### *Show Mod Sharpe*
-This will produce a label for eigen portfolio 1, 2, optimal, and the base index if set to yes.  The Sharpe ratio is a daily Sharpe ratio but does not use a risk free rate.  The user can use this to compare each portfolios.
+This will produce a label for eigen portfolio 1, 2, optimal, and the base index if set to yes.  The Sharpe ratio is a daily Sharpe ratio but does not use a risk free rate.  The user can use this to compare each portfolios.  (Note: TOS is slow at computing this algorithm so the portfolio mean and variance is is estimated on the portfolio return line and not the variances and covariances between each asset which should be standard.)
 
 ### *Show Vector Choice*
 This will show a cloud on the chart when the optimal eigen portfolio switches from eigen portfolio 1 to number 2.  Green is the first eigen portfolio which is seen as directly correlated with the overall market movement.  A red cloud indicates eigen portfolio 2 weighting and this is seen as uncorrelated with the first eigen portfolio and uncorrelated with market movements.
@@ -74,13 +74,30 @@ plot the cumulative returns for the base index.
 
 ### *Optimize*
 The optimization method which uses **Eigen Rotate Length** input lookback to optimize on.  The user can choose from these 3 methods:
-+ **Mean Return**
++ **Mean Return : **
 Chooses the eigen portfolio with the highest average returns.
 
-+ **Modified Sharpe**
++ **Modified Sharpe : **
 Chooses the eigen portfolio with the highest modified sharpe ratio.
 
-+ **Cum Sum**
++ **Cum Sum : **
 Chooses the eigen portfolio with the highest cumulative returns.
 
+### *Relationship*
+The user can choose between covariance or correlation when computing the eigenvectors.  This is user preference however, covariance is the developers preference.
+
+### *Ticker 1*
+First stock ticker symbol.
+
+### *Ticker 2*
+Second stock ticker symbol.
+
+### *Ticker 3*
+Third stock ticker symbol.
+
+### *Ticker 4*
+Fourth stock ticker symbol.
+
+### *BASE*
+The base ticker symbol to compare your portfolio to.
 
