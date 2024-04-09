@@ -101,3 +101,5 @@ Fourth stock ticker symbol.
 ### *BASE*
 The base ticker symbol to compare your portfolio to.
 
+# *Chart Settings*
+
