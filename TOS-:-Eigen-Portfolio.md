@@ -102,10 +102,15 @@ Fourth stock ticker symbol.
 The base ticker symbol to compare your portfolio to.
 
 # *Chart Settings*
-This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
+1. **Chart Error (Exclamation Point)**:
+   - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.
+   - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
+
+2. **Algorithm Error (Bar Requirement Label)**:
+   - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing input data.
+   - **Solution**: Address by either reducing the lookback required or increasing the bar numbers on the chart to accommodate the algorithm's requirements and ensure accurate processing of data.
+
 ![](https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_error.JPG)\
-Then the user must increase the bar number or reduce the training amount.  This error can be overcome in the following ways:
-+ The user can increase the training bar number by increasing the number of bar on the char by clicking on the time frame setup and increasing the time interval. See below:
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_1.png" 
         width="1200" 
@@ -117,5 +122,5 @@ Then the user must increase the bar number or reduce the training amount.  This 
         height="600" />
 </p>
 
-+ The user can also just decrease the train number in user settings.
+
 
