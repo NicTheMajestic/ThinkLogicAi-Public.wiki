@@ -109,8 +109,8 @@ The base ticker symbol to compare your portfolio to.
 <p align="center">
 <img src="
 https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
-        width="400" 
-        height="600" />
+        width="600" 
+        height="400" />
 </p>
 
    - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
