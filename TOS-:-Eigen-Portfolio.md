@@ -102,6 +102,11 @@ Fourth stock ticker symbol.
 The base ticker symbol to compare your portfolio to.
 
 # *Chart Settings*
+Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and resolutions for errors.
+
+## **Symbol Type**
+This indicator does not do well on lower time frames and is more of an investing strategy.  To get the best results, use this on a daily time frame chart and only use stock tickers and not futures symbols when looking at  a chart.
+
 ## **Chart Error (Exclamation Point)**:
    - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
      explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
