@@ -103,7 +103,8 @@ The base ticker symbol to compare your portfolio to.
 
 # *Chart Settings*
 1. **Chart Error (Exclamation Point)**:
-   - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.
+   - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
+     explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
    - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
 
 2. **Algorithm Error (Bar Requirement Label)**:
