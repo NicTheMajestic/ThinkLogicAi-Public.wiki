@@ -66,6 +66,50 @@ The K-Means algorithm is a clustering technique used in machine learning to part
   classification bars with downtrend.
 
 # *Chart Settings*
+
+# *Chart Settings*
+
+Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and how to resolve them when they appear.
+
+
+## **Chart Error (Exclamation Point)**:
+   - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
+     explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
+
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
+        width="600" 
+        height="400" />
+</p>
+
+   - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
+
+
+## **Algorithm Error (Bar Requirement Label)**:
+   - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing 
+     input data.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG" 
+        width="400" 
+        height="50" />
+</p>
+
+   - **Solution**: Address by either reducing the lookback required or increasing the bar numbers on the chart to accommodate the algorithm's requirements and ensure accurate processing of data.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_1.png" 
+        width="1200" 
+        height="400" />
+</p>
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_2.png" 
+        width="400" 
+        height="600" />
+</p>
+
+
 This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
 
 ![](https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG)\
