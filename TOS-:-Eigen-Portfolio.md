@@ -105,7 +105,16 @@ The base ticker symbol to compare your portfolio to.
 1. **Chart Error (Exclamation Point)**:
    - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
      explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
+
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
+        width="400" 
+        height="600" />
+</p>
+
    - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
+
 
 2. **Algorithm Error (Bar Requirement Label)**:
    - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing input data.
