@@ -48,7 +48,7 @@ This indicator does not do well on lower time frames and is more of an investing
 
 <p align="center">
 <img src="
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error.JPG" 
         width="600" 
         height="400" />
 </p>
