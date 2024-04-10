@@ -39,8 +39,6 @@ The number of clusters to choose from.  A good thing to remember is longer time 
 
 Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and how to resolve them when they appear.
 
-## **Symbol Type**
-This indicator does not do well on lower time frames and is more of an investing strategy.  To get the best results, use this on a daily time frame chart and only use stock tickers and not futures symbols when looking at  a chart.
 
 ## **Chart Error (Exclamation Point)**:
    - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
@@ -61,7 +59,7 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
      input data.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_error.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error.JPG" 
         width="400" 
         height="50" />
 </p>
