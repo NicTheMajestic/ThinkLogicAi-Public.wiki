@@ -78,27 +78,6 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 </p>
 
 
-
-
-This algorithm is based on training data and testing data.  If the algorithm doesn't have enough training data to calculate the algorithm, then it will never converge to the cluster centers.  If the following error occurs:
-![](https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error.JPG)\
-Then the user must increase the bar number or reduce the training amount.  This error can be overcome in the following ways:
-+ The user can increase the training bar number by increasing the number of bar on the char by clicking on the time frame setup and increasing the time interval. See below:
-<p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_1.png" 
-        width="1200" 
-        height="400" />
-</p>
-<p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_2.png" 
-        width="400" 
-        height="600" />
-</p>
-
-+ The user can also just decrease the train number in user settings.
-
-
-
 # *Usage*
 Understanding phase shifts is essential for the application of this indicator, as they signify not only a change in momentum but also a change in trend within the market.
 
