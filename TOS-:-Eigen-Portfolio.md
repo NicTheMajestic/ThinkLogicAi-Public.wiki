@@ -109,8 +109,8 @@ The base ticker symbol to compare your portfolio to.
 <p align="center">
 <img src="
 https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
-        width="800" 
-        height="600" />
+        width="600" 
+        height="400" />
 </p>
 
    - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
@@ -118,10 +118,13 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 
 2. **Algorithm Error (Bar Requirement Label)**:
    - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing input data.
+
+<p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_error.JPG" 
-        width="600" 
-        height="100" />
+        width="400" 
+        height="600" />
 </p>
+
    - **Solution**: Address by either reducing the lookback required or increasing the bar numbers on the chart to accommodate the algorithm's requirements and ensure accurate processing of data.
 
 <p align="center">
