@@ -74,13 +74,13 @@ plot the cumulative returns for the base index.
 
 ### *Optimize*
 The optimization method which uses **Eigen Rotate Length** input lookback to optimize on.  The user can choose from these 3 methods:
-+ **Mean Return : **
++ *Mean Return : *
 Chooses the eigen portfolio with the highest average returns.
 
-+ **Modified Sharpe : **
++ *Modified Sharpe : *
 Chooses the eigen portfolio with the highest modified sharpe ratio.
 
-+ **Cum Sum : **
++ *Cum Sum : *
 Chooses the eigen portfolio with the highest cumulative returns.
 
 ### *Relationship*
