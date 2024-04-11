@@ -144,5 +144,7 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
         height="600" />
 </p>
 
+# *Usage*
+
 
 
