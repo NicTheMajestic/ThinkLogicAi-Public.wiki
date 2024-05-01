@@ -77,7 +77,7 @@ The covariance matrix is preferred in PCA analysis when the scale and magnitude 
 This algorithm was built for higher time frames (daily bars).  Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and how to resolve them when they appear.
 
 
-## **Chart Error (Exclamation Point)**:
+### **Chart Error (Exclamation Point)**:
    - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
      explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
 
@@ -91,7 +91,7 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
    - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
 
 
-## **Algorithm Error (Bar Requirement Label)**:
+### **Algorithm Error (Bar Requirement Label)**:
    - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing 
      input data.
 
