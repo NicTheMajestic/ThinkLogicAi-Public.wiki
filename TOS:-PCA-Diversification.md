@@ -48,3 +48,21 @@ Shows a label for each stocks weighting according to eigenvector 1 (Most varianc
 
 ### **Show Vector 5**
 Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_5: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+
+### **Relationship**
+
+In PCA analysis, the choice between using covariance or correlation matrices has significant implications:
+
+Covariance Matrix:
+Calculates the covariance between variables, which measures how two variables change together.
+Sensitive to the scale of the variables, meaning variables with larger magnitudes may dominate the analysis.
+Useful when the scale and units of measurement for variables are consistent and meaningful.
+May lead to biased results if variables have different units or scales.
+Correlation Matrix:
+Standardizes variables to have a mean of 0 and a standard deviation of 1, making them directly comparable regardless of scale.
+Focuses solely on the linear relationship between variables, regardless of their magnitudes.
+Less sensitive to outliers and extreme values compared to covariance.
+Particularly useful when variables have different scales or units of measurement, as it ensures fair comparison.
+Produces eigenvectors that reflect the direction and strength of linear relationships between variables, making them easier to interpret.
+Especially suitable for financial data analysis, where variables like stock prices may vary widely in magnitude.
+Overall, the choice between covariance and correlation matrices depends on the specific characteristics of the dataset and the goals of the analysis. Correlation matrices are often preferred in PCA analysis, particularly for financial data, due to their ability to standardize variables and provide interpretable results regardless of scale differences among variables.
