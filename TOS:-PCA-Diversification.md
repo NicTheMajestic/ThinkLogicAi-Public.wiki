@@ -96,12 +96,6 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
    - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing 
      input data.
 
-<p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG" 
-        width="400" 
-        height="50" />
-</p>
-
    - **Solution**: Address by either reducing the lookback required or increasing the bar numbers on the chart to accommodate the algorithm's requirements and ensure accurate processing of data.
 
 <p align="center">
