@@ -17,3 +17,34 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_div_in_1.J
         width="600" 
         height="600" />
 </p>
+
+### **lookback**
+The bar amount to train on.  This is the amount of bars the covariance or correlation matrix will train on.
+
+### **Iterate**
+the amount of bars needed to compute each eigenvectors.  Leave on default setting.
+
+### **Minimum Variance**
+
+Eigenvectors in PCA analysis are ordered based on how much variance they explain in the data. The first eigenvector explains the most variance, followed by the second eigenvector, and so on. In the context of stocks, this ordering is significant because the first eigenvector often aligns with the overall market movement.  As you add each eigenvectors variance to the one before it you will have a cumulative variance.  This user input defines the minimum amount  of variance to explain your portfolio which will be used to explain the rank of your diversification.  Many researches suggest 75% explanation in variance from eigenvectors is optimal.
+
+### **Show train Convergence**
+This will place a dotted vertical line on the chart when the algorithm starts and a dotted line stating when the algorithm has converged.
+
+### **Show eigen cum var**
+This shows the cumulative eigenvector variance for each eigenvector 1 through 5.
+
+### **Show Vector 1**
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_1: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  So, since this is eigenvector 1 and eigenvector 1 represents the overall market variance, a negative weight would indicate an inverse relationship with the overall market variance.
+
+### **Show Vector 2**
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_2: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  
+
+### **Show Vector 3**
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_3: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+
+### **Show Vector 4**
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_4: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+
+### **Show Vector 5**
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_5: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
