@@ -11,3 +11,9 @@ What's really exciting about eigen portfolios is that they're different and more
 In a nutshell, this new machine learning code in ThinkScript is like having a smart advisor by your side, showing you how well diversified your portfolio is and which stocks might be marching to the same beat. It's a game-changer for investors of all levels, offering clarity and confidence in your investment decisions.
 
 # *User Settings*
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
+        width="600" 
+        height="400" />
+</p>
