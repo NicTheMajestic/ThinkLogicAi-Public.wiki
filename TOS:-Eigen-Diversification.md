@@ -9,3 +9,5 @@ Why is this important? Well, it helps you see if you've put all your eggs in one
 What's really exciting about eigen portfolios is that they're different and more advanced than traditional diversification methods. See, when people talk about diversifying to reduce risk, they often mean spreading investments across different sectors or choosing stocks with different betas. But here's the catch – even with these methods, you could still be exposed to the same underlying risk. Eigen portfolios take it a step further by uncovering those hidden connections between stocks, helping you diversify in a more meaningful and effective way.
 
 In a nutshell, this new machine learning code in ThinkScript is like having a smart advisor by your side, showing you how well diversified your portfolio is and which stocks might be marching to the same beat. It's a game-changer for investors of all levels, offering clarity and confidence in your investment decisions.
+
+# *User Settings*
