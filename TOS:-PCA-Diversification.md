@@ -54,10 +54,10 @@ Shows a label for each stocks weighting according to eigenvector 1 (Most varianc
 In PCA analysis, the choice between using covariance or correlation matrices has significant implications:
 
 **Covariance Matrix:**
- +Calculates the covariance between variables, which measures how two variables change together.
- +Sensitive to the scale of the variables, meaning variables with larger magnitudes may dominate the analysis.
- +Useful when the scale and units of measurement for variables are consistent and meaningful.
- +May lead to biased results if variables have different units or scales.
+ + Calculates the covariance between variables, which measures how two variables change together.
+ + Sensitive to the scale of the variables, meaning variables with larger magnitudes may dominate the analysis.
+ + Useful when the scale and units of measurement for variables are consistent and meaningful.
+ + May lead to biased results if variables have different units or scales.
 
 **Correlation Matrix:**
 +Standardizes variables to have a mean of 0 and a standard deviation of 1, making them directly comparable regardless of scale.
