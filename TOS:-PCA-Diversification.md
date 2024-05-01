@@ -70,3 +70,5 @@ In PCA analysis, the choice between using covariance or correlation matrices has
  + Especially suitable for financial data analysis, where variables like stock prices may vary widely in magnitude.
 
 Overall, the choice between covariance and correlation matrices depends on the specific characteristics of the dataset and the goals of the analysis. Correlation matrices are often preferred in PCA analysis, particularly for financial data, due to their ability to standardize variables and provide interpretable results regardless of scale differences among variables.
+
+The covariance matrix is preferred in PCA analysis when the scale and magnitude of variables are uniform and when the analysis does not require standardization for interpretability or comparison purposes. It's also suitable when the focus is on understanding the absolute magnitude of variability in the dataset.
