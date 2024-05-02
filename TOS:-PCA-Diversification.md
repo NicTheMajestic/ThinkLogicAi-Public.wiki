@@ -35,19 +35,19 @@ This will place a dotted vertical line on the chart when the algorithm starts an
 This shows the cumulative eigenvector variance for each eigenvector 1 through 5.
 
 ### **Show Vector 1**
-Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_1: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  So, since this is eigenvector 1 and eigenvector 1 represents the overall market variance, a negative weight would indicate an inverse relationship with the overall market variance.
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker: 1 = wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  So, since this is eigenvector 1 and eigenvector 1 represents the overall market variance, a negative weight would indicate an inverse relationship with the overall market variance.
 
 ### **Show Vector 2**
-Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_2: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker: 2 = wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector).  
 
 ### **Show Vector 3**
-Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_3: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker: 3 = wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
 
 ### **Show Vector 4**
-Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_4: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker: 4 = wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
 
 ### **Show Vector 5**
-Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker n_5: wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
+Shows a label for each stocks weighting according to eigenvector 1 (Most variance).  It will show in the format by [Stock ticker: 5 = wt] where n is the row number and 1 is the first column.  Remember this matrix has 5 rows, one for each stock and 5 columns,  1 for each eigenvector.  Wt is the loading for this stock exposure to that eigenvector or what can be referred to as risk vector.  A negative weighting would indicate a negative relationship to that eigenvector (or risk vector). 
 
 ### **Relationship**
 
@@ -137,7 +137,9 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
         width="500" 
         height="50" />
 </p>
-
+<p align="center">
+NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
+</p>
 
 
 
@@ -147,6 +149,9 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.JPG" 
         width="500" 
         height="50" />
+</p>
+<p align="center">
+NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
 </p>
 
 
