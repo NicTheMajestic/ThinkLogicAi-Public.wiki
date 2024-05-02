@@ -29,7 +29,7 @@ the amount of bars needed to compute each eigenvectors.  Leave on default settin
 Eigenvectors in PCA analysis are ordered based on how much variance they explain in the data. The first eigenvector explains the most variance, followed by the second eigenvector, and so on. In the context of stocks, this ordering is significant because the first eigenvector often aligns with the overall market movement.  As you add each eigenvectors variance to the one before it you will have a cumulative variance.  This user input defines the minimum amount  of variance to explain your portfolio which will be used to explain the rank of your diversification.  Many researches suggest 75% explanation in variance from eigenvectors is optimal.
 
 ### **Show train Convergence**
-This will place a dotted vertical line on the chart when the algorithm starts and a dotted line stating when the algorithm has converged.
+This will place a dotted vertical line on the chart when the algorithm starts and a dotted line stating when the algorithm has converged.  All data after "Algo Converged" is not used in calculating eigenvectors.
 
 ### **Show eigen cum var**
 This shows the cumulative eigenvector variance for each eigenvector 1 through 5.
@@ -107,3 +107,8 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
         width="400" 
         height="600" />
 </p>
+
+# *Usage*
+
+To start use the default settings for the algorithm, and enter the the stock tickers of the 5 symbols you want to analyze as a portfolio.  Below we show an example of AMD, BAC, XOM, TSLA, and GLD.  
+
