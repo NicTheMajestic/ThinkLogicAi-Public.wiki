@@ -146,7 +146,9 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
         width="500" 
-        height="50" /> \
+        height="50" />
+</p>
+<p align="center">
 NOTE: Symbol N_1 indicates row N and first eigenvector
 </p>
 
@@ -162,7 +164,7 @@ Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.png" 
-        width="1000" 
+        width="800" 
         height="50" />
 </p> 
 
