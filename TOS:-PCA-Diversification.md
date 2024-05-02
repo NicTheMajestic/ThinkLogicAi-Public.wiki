@@ -134,6 +134,6 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1_load.png" 
         width="400" 
-        height="50" />
+        height="100" />
 </p>
 
