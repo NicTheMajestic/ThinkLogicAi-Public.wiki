@@ -168,7 +168,7 @@ The third risk vector we can see that this appears to be a drop in the tech sect
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.JPG" 
-        width="1020" 
+        width="1040" 
         height="30" />
 </p> 
 <p align="center">
