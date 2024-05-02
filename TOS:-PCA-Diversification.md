@@ -126,7 +126,7 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1.png" 
-        width="400" 
-        height="50" />
+        width="600" 
+        height="200" />
 </p>
 
