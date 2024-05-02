@@ -161,7 +161,7 @@ Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.png" 
-        width="750" 
-        height="50" />
+        width="1100" 
+        height="100" />
 </p> 
 
