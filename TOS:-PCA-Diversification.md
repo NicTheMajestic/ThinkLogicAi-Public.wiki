@@ -148,23 +148,24 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
         width="500" 
         height="50" />
 </p>
+
 <p align="center">
-NOTE: Symbol N_1 indicates row N and first eigenvector
+NOTE: Symbol: N_1 indicates row N and first eigenvector. The second number always represents the eigenvector
 </p>
 
 In this example above we have switched GLD for an inverse index to the market, SQQQ.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
 
 ### **Maximum Eigenvector Loadings**
 
-In the final stage of eigenportfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market downturn.
+In the final stage of eigen portfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market downturn.
 
 Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
 
-Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors. 
+Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.png" 
-        width="800" 
+        width="900" 
         height="50" />
 </p> 
 
