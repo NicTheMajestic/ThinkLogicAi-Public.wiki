@@ -160,7 +160,7 @@ Additionally, we examine the direction of weights on the other significant eigen
 Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors. 
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.png" 
         width="500" 
         height="50" />
 </p> 
