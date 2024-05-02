@@ -126,8 +126,8 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1.png" 
-        width="300" 
-        height="100" />
+        width="200" 
+        height="50" />
 </p>
 
 The image above shows the label of a portfolio of 5 assets that will appear in the thinkscript code.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
