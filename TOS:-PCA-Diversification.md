@@ -133,7 +133,7 @@ The image above shows the label of a portfolio of 5 assets consisting of AMD, BA
 Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1_load.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1_green.JPG" 
         width="500" 
         height="50" />
 </p>
