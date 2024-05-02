@@ -18,7 +18,7 @@ In a nutshell, this new machine learning code in ThinkScript is like having a sm
 <p align="center">
 <img src="
 https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eigen_div_in_1.JPG" 
-        width="600" 
+        width="550" 
         height="600" />
 </p>
 
