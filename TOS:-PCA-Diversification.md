@@ -123,3 +123,10 @@ Each risk factor, represented by an eigenvector in our portfolio, encapsulates a
 
 ### **Diversification Rank**
 In our analysis, we examine how many eigenvectors (risk factors) are required to explain a user-defined amount of variance, typically around 75%. This metric serves as a gauge for portfolio diversification, as it indicates the extent to which the portfolio's risk is spread across multiple sources. A portfolio that requires more eigenvectors to explain the same amount of variance is considered more diversified because its assets are not predominantly explained by a single risk factor. By prioritizing assets that contribute to diversification across multiple eigenvectors, investors can construct portfolios that are better insulated against specific market movements and better positioned to weather a variety of economic conditions.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1.png" 
+        width="400" 
+        height="50" />
+</p>
+
