@@ -147,6 +147,7 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
         width="500" 
         height="50" />
+NOTE: Symbol N_1 indicates row N and first eigenvector
 </p>
 
 In this example above we have switched GLD for an inverse index to the market, SQQQ.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
