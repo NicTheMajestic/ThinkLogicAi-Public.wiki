@@ -144,7 +144,7 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD which is the same portfolio as in step 1.  we can see that all of the weights are positive, with GLD being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.JPG" 
         width="500" 
         height="50" />
 </p>
