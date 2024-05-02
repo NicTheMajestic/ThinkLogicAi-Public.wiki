@@ -128,9 +128,6 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 The image above shows the label of a portfolio of 5 assets consisting of AMD, BAC, XOM, TSLA, and GLD.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
 
-### **Maximum Eigenvector Loadings**
-In eigen portfolio analysis, examining the highest weighting for an asset across all eigenvectors offers insight into diversification. If an asset has its highest weighting on a specific eigenvector, it indicates that the asset is most strongly correlated with the risk factor represented by that eigenvector. For instance, if an asset has the highest weighting on the second eigenvector, it suggests that the asset's movements are most influenced by the risk captured by the second eigenvector. By analyzing these highest weightings across all eigenvectors for each asset in the portfolio, investors can discern how individual assets are exposed to various sources of risk. This understanding helps in diversifying the portfolio by spreading risk exposure across multiple factors, thereby enhancing resilience to specific market movements and improving overall risk management.
-
 
 ### **First Eigenvector Loadings**
 Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
@@ -154,4 +151,17 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
 
 In this example above we have switched GLD for an inverse index to the market, SQQQ.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
 
+### **Maximum Eigenvector Loadings**
+
+In the final stage of eigenportfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market downturn.
+
+Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
+
+Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors. 
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
+        width="500" 
+        height="50" />
+</p> 
 
