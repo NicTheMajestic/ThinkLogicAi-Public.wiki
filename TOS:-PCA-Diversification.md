@@ -149,9 +149,7 @@ Above is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD 
         height="50" />
 </p>
 
-<p align="center">
-NOTE: Symbol: N_1 indicates row N and first eigenvector. The second number always represents the eigenvector
-</p>
+
 
 In this example above we have switched GLD for an inverse index to the market, SQQQ.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
 
@@ -161,11 +159,19 @@ In the final stage of eigen portfolio construction, we focus on each asset's hig
 
 Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
 
-Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute 
+Below we analyze the portfolio of AMD, BAC, XOM, TSLA, and GLD.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of GLD is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that GLD doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into GLD. 
+
+We can see that in the second vector BAC and XOM move move inverse to this risk factor where as AMD and TSLA move up.  One could 
+infer about this that this vector could represent a downturn in finance and oil sectors while there is a moderate increase in the tech sector and also a flight to some sort of safety with GLD.  
+
+The third risk vector we can see that this appears to be a drop in the tech sector with moderate gains in finance and larger gains in the energy sector and also a flight to safety in GLD.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.JPG" 
         width="1020" 
         height="30" />
 </p> 
+<p align="center">
+NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
+</p>
 
