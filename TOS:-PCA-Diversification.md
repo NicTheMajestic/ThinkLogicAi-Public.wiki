@@ -126,7 +126,7 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
         height="50" />
 </p>
 
-The image above shows the label of a portfolio of 5 assets that will appear in the thinkscript code.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
+The image above shows the label of a portfolio of 5 assets consisting of AMD, BAC, XOM, TSLA, and GLD.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
 
 ### **First Eigenvector Loadings**
 Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
@@ -136,4 +136,13 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
         width="500" 
         height="50" />
 </p>
+
+Here is an example of a portfolio consisting of AMD, BAC, XOM and TSLA and GLD which is the same portfolio as in step 1.  we can see that all of the weights are positive, with GLD being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_2.png" 
+        width="500" 
+        height="50" />
+</p>
+
 
