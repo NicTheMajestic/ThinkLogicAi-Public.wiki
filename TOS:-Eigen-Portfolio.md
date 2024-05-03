@@ -134,10 +134,9 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 </p>
 
 
-
 When venturing into the realm of eigen portfolios, the initial step involves seeking out a well-diversified portfolio boasting a high rank, comprising assets with maximum loadings that aren't solely concentrated on the first eigenvector. This critical endeavor is elucidated through the PCA Diversifier program.
 
-Within this framework, eigenvectors take center stage, representing distinct risk factors that are uncorrelated with one another. While the first eigenvector typically correlates with market variance, determining the nature of the subsequent risk factors proves to be more elusive. For a comprehensive understanding of this phenomenon, I recommend delving into the details provided within the PCA Diversifier algorithm.
+Within this framework, eigenvectors take center stage, representing distinct risk factors that are uncorrelated with one another. While the first eigenvector typically correlates with market variance, determining the nature of the subsequent risk factors proves to be more elusive. For a comprehensive understanding of this phenomenon, I recommend delving into the details provided within the PCA Diversifier algorithm with [This Link](WikiPageURL).
 
 In the algorithm's foundation lies the estimation of eigen portfolios 1 through 5, each vector meticulously normalized within its respective eigenvector, ensuring that the absolute weights sum to 1. Although we normalize the absolute value of weights to sum to 1, each individual weight can be positive or negative, indicating that we can be long or short an asset. This normalization enables the straightforward multiplication of each weight by cash to ascertain the total allocation towards that asset for the specific risk factor under consideration. 
 
