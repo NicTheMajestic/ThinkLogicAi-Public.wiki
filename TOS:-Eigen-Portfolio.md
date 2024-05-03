@@ -1,4 +1,5 @@
 # *Description*
+Introducing the very first accurately coded machine learning code in ThinkScript! This groundbreaking tool, known as eigen portfolios, offers a simple yet powerful way for non-technical folks to understand their portfolio diversification. Imagine it as a sort of compass guiding you through the complexities of investing.
 
 Eigen portfolios, derived through eigenvector decomposition of either a covariance or correlation matrix of asset returns, represent a machine learning approach to diversification in finance and investment analysis.
 
