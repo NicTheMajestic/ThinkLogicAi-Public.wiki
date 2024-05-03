@@ -65,3 +65,37 @@ Overall, the choice between covariance and correlation matrices depends on the s
 
 The covariance matrix is preferred in PCA analysis when the scale and magnitude of variables are uniform and when the analysis does not require standardization for interpretability or comparison purposes. It's also suitable when the focus is on understanding the absolute magnitude of variability in the dataset.
 
+### *Show Port 1*
+Gives a plot on the chart that shows the Eigen portfolio 1 return line.
+
+### *Show Port 2*
+Gives a plot on the chart that shows the Eigen Portfolio 2 return line.
+
+### *Show Port 3*
+Gives a plot on the chart that shows the Eigen Portfolio 3 return line.
+
+### *Show Optimal Port*
+Gives a plot of the optimized portfolio return line.
+ 
+### *Show even Wt Port*
+Gives a plot of the evenly allocated return line.  This assumes equal cash allocated towards each asset.
+
+### *Show Index*
+Gives a plot of of the user defined input of "base" which is the index you want to compare returns and return line to.
+
+### *Show todays return*
+Shows a label with todays return on the optimized portfolio.
+
+### *Cash*
+Cash used in determining how many shares of each asset to buy.
+
+### *Show allocate*
+shows a label of how many shares to buy of each asset to match the return line for optimized returns.
+
+### *Show stats*
+Displays a label of the returns of optimized returns, even weight returns, index returns, and eigen portfolios 1,2,3.
+
+### *Show first Vector*
+gives a label of the first eigenvector that is normalized to percent.  This is informative because the first eigenvector contains the most variance and is considered to be the overall market direction.  A negative weight would indicate that asset moves inverse to the market.
+
+
