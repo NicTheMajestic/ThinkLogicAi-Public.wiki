@@ -158,3 +158,11 @@ The following is the steps in using this algorithm:
 
 Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index.
 
+</p>
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
+        width="1000" 
+        height="600" />
+</p>
+
+
