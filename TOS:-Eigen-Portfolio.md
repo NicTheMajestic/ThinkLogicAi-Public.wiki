@@ -166,8 +166,8 @@ Below is an example showcasing an event-weighted vector, the optimal portfolio, 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_label.JPG" 
-        width="600" 
-        height="50" />
+        width="800" 
+        height="100" />
 </p>
 
 <p align="center">
