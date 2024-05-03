@@ -98,4 +98,50 @@ Displays a label of the returns of optimized returns, even weight returns, index
 ### *Show first Vector*
 gives a label of the first eigenvector that is normalized to percent.  This is informative because the first eigenvector contains the most variance and is considered to be the overall market direction.  A negative weight would indicate that asset moves inverse to the market.
 
+# *Chart Settings*
+This algorithm was built for higher time frames (daily bars).  Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and how to resolve them when they appear.
 
+
+### **Chart Error (Exclamation Point)**:
+   - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
+     explanation point in the top left corner of the chart.  The error will read "Calculation involves too many historical bars..."
+
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png" 
+        width="600" 
+        height="400" />
+</p>
+
+   - **Solution**: Resolve by decreasing the lookback parameter to enable the chart to run smoothly and load without errors.
+
+
+### **Algorithm Error (Bar Requirement Label)**:
+   - Arises from issues within the algorithm's logic or implementation, possibly leading to incorrect computations or unexpected behavior when processing 
+     input data.
+
+   - **Solution**: Address by either reducing the lookback required or increasing the bar numbers on the chart to accommodate the algorithm's requirements and ensure accurate processing of data.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_1.png" 
+        width="1200" 
+        height="400" />
+</p>
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_setting_2.png" 
+        width="400" 
+        height="600" />
+</p>
+
+# *Usage*
+Of course, here are all the paragraphs together:
+
+When venturing into the realm of eigen portfolios, the initial step involves seeking out a well-diversified portfolio boasting a high rank, comprising assets with maximum loadings that aren't solely concentrated on the first eigenvector. This critical endeavor is elucidated through the PCA Diversifier program.
+
+Within this framework, eigenvectors take center stage, representing distinct risk factors that are uncorrelated with one another. While the first eigenvector typically correlates with market variance, determining the nature of the subsequent risk factors proves to be more elusive. For a comprehensive understanding of this phenomenon, I recommend delving into the details provided within the PCA Diversifier algorithm.
+
+In the algorithm's foundation lies the estimation of eigen portfolios 1 through 5, each vector meticulously normalized within its respective eigenvector, ensuring that the absolute weights sum to 1. Although we normalize the absolute value of weights to sum to 1, each individual weight can be positive or negative, indicating that we can be long or short an asset. This normalization enables the straightforward multiplication of each weight by cash to ascertain the total allocation towards that asset for the specific risk factor under consideration. 
+
+Moving forward through each bar, the algorithm proceeds to estimate cumulative returns for each eigen portfolio alongside an optimized portfolio. This optimized portfolio is the product of a proprietary algorithm, strategically selecting between which portfolio to be fully allocated in, thereby maximizing the potential for returns while minimizing risk exposure.
+
+In the long run, markets exhibit a tendency to trend upwards, leading to a scenario where, most of the time, our allocation will lean towards eigenvector 1, given its strong correlation with market moves. However, there are instances when markets are influenced by different risk factors, as detailed further in the PCA Diversifier algorithm. Examples of such risk factors include jumps in energy prices causing a decline in the stock market, spikes in interest rates impacting tech stocks (many of which are financed through debt), or black swan events like a bank failure affecting the financial sector. The essence of this method's potency lies in its allocation towards uncorrelated risk factors or eigenvectors. This strategic allocation provides insulation against market events, allowing us to switch to an uncorrelated risk vector when significant risk is detected. It's crucial to note that this strategy does not entail a move inversely correlated to the market, as that would imply a negative correlation.
