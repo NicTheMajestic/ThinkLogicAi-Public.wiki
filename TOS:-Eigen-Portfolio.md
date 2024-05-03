@@ -147,7 +147,7 @@ In the long run, markets exhibit a tendency to trend upwards, leading to a scena
 The following is the steps in using this algorithm:
 
 1) **Use PCA Diversifier**:
-   - Begin by employing the PCA Diversifier algorithm and this is explained more [here](
+   - Begin by employing the PCA Diversifier algorithm and this is explained more [here](https://github.com/NicTheMajestic/ThinkLogicAi-Public/wiki/TOS:-PCA-Diversification)
    - Ensure that the resulting portfolio has a high rank (3 is the minimum) and that all the loadings are optimized as outlined in the PCA Diversifier algorithm.
 
 2) **Enter Stock Tickers**:
@@ -157,3 +157,4 @@ The following is the steps in using this algorithm:
    - The relationship input can be toggled between covariance and correlation. The difference and uses for each are explained in the user input section. In essence, if the variance in each asset is similar and none dominates completely, covariance could be more optimal. On the other hand, correlation normalizes the relationships and focuses on the overall linear relationship. This might be optimal if one asset has too much variance.
 
 Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index.
+
