@@ -14,3 +14,5 @@ Regardless of the matrix used, eigen portfolios provide several advantages:
 3. **Efficient Frontier Exploration**: Eigen portfolios enable investors to explore the efficient frontier more effectively, helping them understand the trade-offs between risk and return in their portfolio allocations.
 
 In essence, eigen portfolios represent a sophisticated machine learning technique applied to portfolio optimization, contributing to improved risk-adjusted returns and portfolio management strategies through enhanced diversification.
+
+# *User Settings*
