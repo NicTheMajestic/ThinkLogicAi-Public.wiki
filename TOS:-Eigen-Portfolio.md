@@ -156,13 +156,30 @@ The following is the steps in using this algorithm:
 
    - The relationship input can be toggled between covariance and correlation. The difference and uses for each are explained in the user input section. In essence, if the variance in each asset is similar and none dominates completely, covariance could be more optimal. On the other hand, correlation normalizes the relationships and focuses on the overall linear relationship. This might be optimal if one asset has too much variance.
 
-Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index.
+Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index. 
 
-</p>
 <p align="center">
+Image of the returns line and labels of performance
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
         width="1500" 
         height="400" />
 </p>
+
+<p align="center">
+Image of zoomed in label performance
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
+        width="1500" 
+        height="400" />
+</p>
+
+<p align="center">
+Image of toggling the input for display check
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
+        width="1500" 
+        height="400" />
+</p>
+
+
+
 
 
