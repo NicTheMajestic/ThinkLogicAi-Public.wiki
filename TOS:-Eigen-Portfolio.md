@@ -20,11 +20,11 @@ In essence, eigen portfolios represent a sophisticated machine learning techniqu
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_in_1.JPG" 
         width="400" 
-        height="50" />
+        height="500" />
 </p>
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_in_2.JPG" 
         width="400" 
-        height="50" />
+        height="500" />
 </p>
 
