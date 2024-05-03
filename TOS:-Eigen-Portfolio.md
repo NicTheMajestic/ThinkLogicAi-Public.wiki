@@ -161,21 +161,21 @@ Below is an example showcasing an event-weighted vector, the optimal portfolio, 
 <p align="center">
 Image of the returns line and labels of performance
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
-        width="1500" 
+        width="1000" 
         height="400" />
 </p>
 
 <p align="center">
 Image of zoomed in label performance
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_label.JPG" 
-        width="1500" 
-        height="400" />
+        width="400" 
+        height="50" />
 </p>
 
 <p align="center">
 Image of toggling the input for display check
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
-        width="1500" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_vec_choose.JPG" 
+        width="1000" 
         height="400" />
 </p>
 
