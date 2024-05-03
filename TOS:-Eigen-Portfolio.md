@@ -27,4 +27,22 @@ In essence, eigen portfolios represent a sophisticated machine learning techniqu
         width="400" 
         height="500" />
 </p>
- ###
+
+
+### *Lookback*
+The number of bars used as a lookback to calculate the covariance or correlation matrix used in estimating Eigenvectors.
+
+### *Iterate*
+Use default setting.  This is the number of iterations to use to calculate each eigenvectors.
+
+### *Display Check*
+This algorithm switches between different eigen portfolios to allocate capital to.  Display check will visually show which vector the optimized Eigen portfolio has allocated towards. Eigen portfolio 1 is green, 2 is magenta, and 3 is cyan.
+
+### *Show Train Convergence*
+will show two dotted lines on the chart where the algorithm starts and when the algorithm has converged. All data to the right of the converged dotted line is not used in calculating eigen vectors.
+
+### *Optimize lookback*
+the lookback used in choosing the vector for the optimized portfolio.
+
+### *Relationship*
+
