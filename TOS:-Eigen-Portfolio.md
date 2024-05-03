@@ -167,7 +167,7 @@ Image of the returns line and labels of performance
 
 <p align="center">
 Image of zoomed in label performance
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/ep_label.JPG" 
         width="1500" 
         height="400" />
 </p>
