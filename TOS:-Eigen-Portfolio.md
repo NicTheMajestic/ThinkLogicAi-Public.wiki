@@ -16,3 +16,9 @@ Regardless of the matrix used, eigen portfolios provide several advantages:
 In essence, eigen portfolios represent a sophisticated machine learning technique applied to portfolio optimization, contributing to improved risk-adjusted returns and portfolio management strategies through enhanced diversification.
 
 # *User Settings*
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/bar_error_phase.JPG" 
+        width="400" 
+        height="50" />
+</p>
