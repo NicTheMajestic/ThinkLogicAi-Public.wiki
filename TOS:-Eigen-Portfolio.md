@@ -45,4 +45,23 @@ will show two dotted lines on the chart where the algorithm starts and when the 
 the lookback used in choosing the vector for the optimized portfolio.
 
 ### *Relationship*
+In PCA analysis, the choice between using covariance or correlation matrices has significant implications:
+
+Covariance Matrix:
+
+Calculates the covariance between variables, which measures how two variables change together.
+Sensitive to the scale of the variables, meaning variables with larger magnitudes may dominate the analysis.
+Useful when the scale and units of measurement for variables are consistent and meaningful.
+May lead to biased results if variables have different units or scales.
+Correlation Matrix:
+
+Standardizes variables to have a mean of 0 and a standard deviation of 1, making them directly comparable regardless of scale.
+Focuses solely on the linear relationship between variables, regardless of their magnitudes.
+Less sensitive to outliers and extreme values compared to covariance.
+Particularly useful when variables have different scales or units of measurement, as it ensures fair comparison.
+Produces eigenvectors that reflect the direction and strength of linear relationships between variables, making them easier to interpret.
+Especially suitable for financial data analysis, where variables like stock prices may vary widely in magnitude.
+Overall, the choice between covariance and correlation matrices depends on the specific characteristics of the dataset and the goals of the analysis. Correlation matrices are often preferred in PCA analysis, particularly for financial data, due to their ability to standardize variables and provide interpretable results regardless of scale differences among variables.
+
+The covariance matrix is preferred in PCA analysis when the scale and magnitude of variables are uniform and when the analysis does not require standardization for interpretability or comparison purposes. It's also suitable when the focus is on understanding the absolute magnitude of variability in the dataset.
 
