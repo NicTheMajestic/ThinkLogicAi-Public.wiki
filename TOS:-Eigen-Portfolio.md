@@ -136,10 +136,24 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 
 When venturing into the realm of eigen portfolios, the initial step involves seeking out a well-diversified portfolio boasting a high rank, comprising assets with maximum loadings that aren't solely concentrated on the first eigenvector. This critical endeavor is elucidated through the PCA Diversifier program.
 
-Within this framework, eigenvectors take center stage, representing distinct risk factors that are uncorrelated with one another. While the first eigenvector typically correlates with market variance, determining the nature of the subsequent risk factors proves to be more elusive. For a comprehensive understanding of this phenomenon, I recommend delving into the details provided within the PCA Diversifier algorithm with [This Link](https://github.com/NicTheMajestic/ThinkLogicAi-Public/wiki/TOS:-PCA-Diversification).
+Within this framework, eigenvectors take center stage, representing distinct risk factors that are uncorrelated with one another. While the first eigenvector typically correlates with market variance, determining the nature of the subsequent risk factors proves to be more elusive. For a comprehensive understanding of this phenomenon, I recommend delving into the details provided within the PCA Diversifier algorithm [Located here](https://github.com/NicTheMajestic/ThinkLogicAi-Public/wiki/TOS:-PCA-Diversification).
 
 In the algorithm's foundation lies the estimation of eigen portfolios 1 through 5, each vector meticulously normalized within its respective eigenvector, ensuring that the absolute weights sum to 1. Although we normalize the absolute value of weights to sum to 1, each individual weight can be positive or negative, indicating that we can be long or short an asset. This normalization enables the straightforward multiplication of each weight by cash to ascertain the total allocation towards that asset for the specific risk factor under consideration. 
 
 Moving forward through each bar, the algorithm proceeds to estimate cumulative returns for each eigen portfolio alongside an optimized portfolio. This optimized portfolio is the product of a proprietary algorithm, strategically selecting between which portfolio to be fully allocated in, thereby maximizing the potential for returns while minimizing risk exposure.
 
 In the long run, markets exhibit a tendency to trend upwards, leading to a scenario where, most of the time, our allocation will lean towards eigenvector 1, given its strong correlation with market moves. However, there are instances when markets are influenced by different risk factors, as detailed further in the PCA Diversifier algorithm. Examples of such risk factors include jumps in energy prices causing a decline in the stock market, spikes in interest rates impacting tech stocks (many of which are financed through debt), or black swan events like a bank failure affecting the financial sector. The essence of this method's potency lies in its allocation towards uncorrelated risk factors or eigenvectors. This strategic allocation provides insulation against market events, allowing us to switch to an uncorrelated risk vector when significant risk is detected. It's crucial to note that this strategy does not entail a move inversely correlated to the market, as that would imply a negative correlation.
+
+The following is the steps in using this algorithm:
+
+1) **Use PCA Diversifier**:
+   - Begin by employing the PCA Diversifier algorithm and this is explained more [here](
+   - Ensure that the resulting portfolio has a high rank (3 is the minimum) and that all the loadings are optimized as outlined in the PCA Diversifier algorithm.
+
+2) **Enter Stock Tickers**:
+   - Once a high-rank portfolio with optimized loadings is obtained, enter the stock tickers into the eigen portfolio algorithm.
+   - Users can adjust settings, primarily focusing on the relationship input, lookback input, and the optimization method.
+
+   - The relationship input can be toggled between covariance and correlation. The difference and uses for each are explained in the user input section. In essence, if the variance in each asset is similar and none dominates completely, covariance could be more optimal. On the other hand, correlation normalizes the relationships and focuses on the overall linear relationship. This might be optimal if one asset has too much variance.
+
+Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index.
