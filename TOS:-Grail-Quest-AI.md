@@ -9,6 +9,12 @@ The tool's emphasis on true out-of-sample performance during backtesting is cruc
 With its innovative, comprehensive, and unbiased approach, Grail Chaser sets itself apart, offering traders a sophisticated, adaptable, and reliable tool for making informed trading decisions.
 
 # *User Settings*
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png" 
+        width="550" 
+        height="600" />
+</p>
 
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png
+
 
