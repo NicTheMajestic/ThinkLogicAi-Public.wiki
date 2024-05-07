@@ -91,6 +91,36 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
         height="600" />
 </p>
 
+# *Usage*
+
+1. **Load the Study into Strategies**:
+   - Begin by integrating the K-means algorithm (referred to as the 'study') into your trading strategy system ('strategies'). This typically involves importing the necessary code or algorithm into your trading platform or analysis software.
+
+2. **Load the Profit Line Code into Studies**:
+   - Incorporate the profit line code, which likely represents the performance or the profitability of different clusters formed by the algorithm, into your studies for further analysis.
+
+3. **Adjust Chart Settings**:
+   - Choose between intraday or daily charts. Ensure that the chart has a sufficient number of bars to allow the algorithm to perform effectively. This depends on the nature of the data and the specifics of the trading strategy.
+
+4. **Modify the Train Bar Amount**:
+   - Adjust the number of bars used for training the algorithm to ensure there is enough out-of-sample data for validation. “Enough” data is subjective and should be determined based on what the trader believes is adequate to validate the strategy’s effectiveness.
+
+5. **Select Technical Inputs**:
+   - From the dropdown menu, select three technical indicators to be used by the algorithm. Adjust the lookback parameters for each signal to tailor the analysis to specific trading conditions or objectives.
+
+6. **Set Z-Normalization to Yes**:
+   - Enable Z-normalization (Z-norm) to standardize the input variables, which helps in dealing with different scales and improving the performance of the clustering algorithm.
+
+7. **Keep Bias Setting to Yes**:
+   - Initially set the bias to ‘Yes’ to observe how the strategy performs under these settings. Bias here could refer to adjusting the algorithm’s sensitivity or predisposition towards certain data patterns.
+
+8. **Choose the Centroid Policy**:
+   - Select a centroid policy between 1 and 2, where these options define which clusters are designated as 'long' (buy) and 'short' (sell). Choose the policy that results in a ‘green’ profit line on the indicator, indicating profitable trades for that cluster.
+
+9. **Interpret Results and Make Adjustments**:
+   - After running the algorithm and observing the results, users can tweak various parameters like the distance metric (e.g., switching between Lorentzian and Euclidean), the bias, and the combinations of technical inputs. There are a total of 1,140 combinations possible, offering extensive testing and optimization opportunities.
+
+This process outlines a comprehensive approach to implementing a K-means clustering algorithm in a trading context, focusing on optimizing trading strategies based on historical data analysis and profit performance.
 
 
 
