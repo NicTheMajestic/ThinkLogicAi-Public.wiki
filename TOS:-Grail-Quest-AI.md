@@ -133,6 +133,17 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_grai
 </p>
 
 
+Next we change the distance metric to Lorentzian and see how the results change.  As shown below, the entries and exits change slightly but not too much.
+
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_grail.JPG" 
+        width="1200" 
+        height="600" />
+</p>
+
+
+
 
 
 
