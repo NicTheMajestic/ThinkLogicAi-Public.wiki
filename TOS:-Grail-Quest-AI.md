@@ -122,14 +122,14 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 
 This process outlines a comprehensive approach to implementing a K-means clustering algorithm in a trading context, focusing on optimizing trading strategies based on historical data analysis and profit performance.
 
-Below is an example of the strategy and the profit line study applied to Tesla on a daily chart.  For this strategy we do not show the technical indicators used (This is up for the user to explore), but we show the results with t
+Below is an example of the strategy and the profit line study applied to Tesla on a daily chart.  For this strategy we do not show the technical indicators used (This is up for the user to explore), but we show the results with 
 the distance metric is set to Euclidean.
 
 <p align="center">
 <img src="
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png" 
-        width="450" 
-        height="600" />
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_grail.JPG" 
+        width="1000" 
+        height="400" />
 </p>
 
 
