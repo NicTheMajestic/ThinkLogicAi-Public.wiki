@@ -8,4 +8,5 @@ The tool's emphasis on true out-of-sample performance during backtesting is cruc
 
 With its innovative, comprehensive, and unbiased approach, Grail Chaser sets itself apart, offering traders a sophisticated, adaptable, and reliable tool for making informed trading decisions.
 
-# *User Inputs*
+# *User Settings*
+
