@@ -10,3 +10,5 @@ With its innovative, comprehensive, and unbiased approach, Grail Chaser sets its
 
 # *User Settings*
 
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png
+
