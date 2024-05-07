@@ -152,6 +152,10 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/grail_policy.JPG
         height="600" />
 </p>
 
+# *Additional Comments*
+This is an experimental method where not alot of research is done in application of K-means and trading.  We have explored the use of 3 clusters in analyzing price action but further analysis is needed on individual clusters which is difficult in TOS.  These indicators appear to work well in environments that trend however the dominant policy occasionally switches when markets are in range.  This will be a next step in further analyzing where we either switch policies in in ranging environments or add a more informative indicator into the model.  
+
+This indicator is also best used with a support and resistance indicator, which ThinklogicAI has developed.  Try using this with the Support and Resistance indicator we developed to maximize precision entries.
 
 
 
