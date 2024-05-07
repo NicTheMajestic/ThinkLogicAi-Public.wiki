@@ -180,5 +180,5 @@ The third risk vector we can see that this appears to be a drop in the tech sect
 NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
 </p>
 
-# *Additional Commentary
+# *Additional Comments*
 This algorithm is currently only for a basket of 5 assets.  Anymore additional assets may be possible to calculate the eigenvectors however TOS is slow when calculating them.  We could add more stocks in the future depending on the demand.
