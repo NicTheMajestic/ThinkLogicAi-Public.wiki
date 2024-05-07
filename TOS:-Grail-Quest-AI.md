@@ -137,7 +137,7 @@ Next we change the distance metric to Lorentzian and see how the results change.
 
 <p align="center">
 <img src="
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_grail.JPG" 
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_lor.JPG" 
         width="1200" 
         height="600" />
 </p>
