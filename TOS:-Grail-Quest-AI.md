@@ -26,7 +26,8 @@ Choose between Euclidean or Lorentzian distance.
 This will show a dotted vertical line that says "TEST START".  Everything after this line is out of sample and not used in training the K-means model.
 
 ### *Centroid Policy*
-Choose between Policy 1 or Policy 2.  This is just to show which cluster is long and which one is short.  Align this with the profit line to ensure that the user chooses the policy that moves the profit line to green.  TOS is limited and has no use of vectors so that is why this part is manual.
+Choose between Policy 1 or Policy 2.  This is just to show which cluster is long and which one is short.  Align this with the profit line to ensure that the user chooses the policy that moves the profit line to green.  TOS is limited and has no use of vectors so that is why this part is manual.  
+NOTE: The long cluster will always be teal and the short cluster will always be magenta.
 
 ### *Size per share*
 The share size each trade.
@@ -123,7 +124,7 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
 This process outlines a comprehensive approach to implementing a K-means clustering algorithm in a trading context, focusing on optimizing trading strategies based on historical data analysis and profit performance.
 
 Below is an example of the strategy and the profit line study applied to Tesla on a daily chart.  For this strategy we do not show the technical indicators used (This is up for the user to explore), but we show the results with 
-the distance metric is set to Euclidean.
+the distance metric is set to Euclidean and the cluster policy to 1.
 
 <p align="center">
 <img src="
@@ -141,6 +142,17 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_lor.
         width="1200" 
         height="600" />
 </p>
+
+Finally, we show what happens when we switch the cluster policy from 1 to 2.  As you can see, the profit flips indicating that  we should use policy 1.
+
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_lor.JPG" 
+        width="1200" 
+        height="600" />
+</p>
+
+
 
 
 
