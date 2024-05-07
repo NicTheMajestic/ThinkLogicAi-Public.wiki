@@ -16,6 +16,46 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png"
         height="600" />
 </p>
 
+### *Train Bar Amount*
+The amount of bars needed to train the algorithm.  Cant exceed 2000 or an error will occur. 
+
+### *Distance Type*
+Choose between Euclidean or Lorentzian distance.  
+
+### *Show Testing*
+This will show a dotted vertical line that says "TEST START".  Everything after this line is out of sample and not used in training the K-means model.
+
+### *Centroid Policy*
+Choose between Policy 1 or Policy 2.  This is just to show which cluster is long and which one is short.  Align this with the profit line to ensure that the user chooses the policy that moves the profit line to green.  TOS is limited and has no use of vectors so that is why this part is manual.
+
+### *Size per share*
+The share size each trade.
+
+### *Bias*
+Depending on the frequency, the user might select to have bias or no bias.  All this means is that the trade will execute on the close of the bar (often right where the signal is) or the open on the next bar.  In backtesting This can leave to false hope if we set the bias to yes and the asset is illiquid.  If one thinks that execution is immediate then Bias can be set to yes otherwise set to no.
+
+### *Z norm*
+This uses a z score normalization for each input.
+
+### *Signal One*
+The user can choose from the following : RSI, CCI, ADX, AccelerationDecelerationOsc, AccumulationDistribution, AlphaJensen, AroonOscillator, ATR, BollingerPercentB, MesaSineWave, MesaLeadWave, MACD, Momentum, RangeIndicator, VolumeOsc,  WilliamsAD, StochasticFast, VolumeRateOfChange, linregband, VWAPspread.
+
+### *Signal Two*
+The user can choose from the following : RSI, CCI, ADX, AccelerationDecelerationOsc, AccumulationDistribution, AlphaJensen, AroonOscillator, ATR, BollingerPercentB, MesaSineWave, MesaLeadWave, MACD, Momentum, RangeIndicator, VolumeOsc,  WilliamsAD, StochasticFast, VolumeRateOfChange, linregband, VWAPspread.
+
+### *Signal Three*
+The user can choose from the following : RSI, CCI, ADX, AccelerationDecelerationOsc, AccumulationDistribution, AlphaJensen, AroonOscillator, ATR, BollingerPercentB, MesaSineWave, MesaLeadWave, MACD, Momentum, RangeIndicator, VolumeOsc,  WilliamsAD, StochasticFast, VolumeRateOfChange, linregband, VWAPspread.
+
+
+### *Signal One Lookback*
+lookback input to signal one.
+
+### *Signal Two Lookback*
+lookback input to signal Two.
+
+### *Signal Three Lookback*
+lookback input to signal three.
+
 
 
 
