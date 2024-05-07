@@ -178,7 +178,7 @@ Below is an example showcasing an event-weighted vector, the optimal portfolio, 
         height="400" />
 </p>
 
-# *Additional Commentary*
+# *Additional Comments*
 This algorithm attempts to choose the optimal weighting for a portfolio of assets.  The optimal chosen weighting switches between different allocations of weighting base on a risk factors performance.   This may or may not be the optimal method when choosing a risk vector to weight on.  We are currently researching other methods, as there is not much literature on this at the moment.
 
 
