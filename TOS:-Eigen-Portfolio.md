@@ -132,6 +132,7 @@ https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/chart_error.png"
         width="400" 
         height="600" />
 </p>
+
 # *Usage*
 
 When venturing into the realm of eigen portfolios, the initial step involves seeking out a well-diversified portfolio boasting a high rank, comprising assets with maximum loadings that aren't solely concentrated on the first eigenvector. This critical endeavor is elucidated through the PCA Diversifier program.
