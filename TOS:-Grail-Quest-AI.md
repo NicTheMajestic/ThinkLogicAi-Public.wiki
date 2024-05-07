@@ -125,6 +125,13 @@ This process outlines a comprehensive approach to implementing a K-means cluster
 Below is an example of the strategy and the profit line study applied to Tesla on a daily chart.  For this strategy we do not show the technical indicators used (This is up for the user to explore), but we show the results with t
 the distance metric is set to Euclidean.
 
+<p align="center">
+<img src="
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png" 
+        width="450" 
+        height="600" />
+</p>
+
 
 
 
