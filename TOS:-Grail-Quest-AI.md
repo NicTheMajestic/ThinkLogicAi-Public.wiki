@@ -128,7 +128,7 @@ the distance metric is set to Euclidean.
 <p align="center">
 <img src="
 https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_grail.JPG" 
-        width="1000" 
+        width="1200" 
         height="600" />
 </p>
 
