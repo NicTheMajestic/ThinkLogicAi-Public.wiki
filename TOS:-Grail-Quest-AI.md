@@ -12,7 +12,7 @@ With its innovative, comprehensive, and unbiased approach, Grail Chaser sets its
 <p align="center">
 <img src="
 https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/inputs.png" 
-        width="550" 
+        width="450" 
         height="600" />
 </p>
 
