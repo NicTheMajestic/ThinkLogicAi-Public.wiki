@@ -147,7 +147,7 @@ Finally, we show what happens when we switch the cluster policy from 1 to 2.  As
 
 <p align="center">
 <img src="
-https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/profit_line_lor.JPG" 
+https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/grail_policy.JPG" 
         width="1200" 
         height="600" />
 </p>
