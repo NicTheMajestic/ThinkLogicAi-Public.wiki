@@ -7,3 +7,5 @@ Offering exceptional customization, Grail Chaser allows users to select from 20 
 The tool's emphasis on true out-of-sample performance during backtesting is crucial for validating the effectiveness of the trading signals it generates. This process offers a realistic assessment of how these signals would perform in actual trading scenarios, building trust in their reliability and effectiveness for future market conditions.
 
 With its innovative, comprehensive, and unbiased approach, Grail Chaser sets itself apart, offering traders a sophisticated, adaptable, and reliable tool for making informed trading decisions.
+
+# *User Inputs*
