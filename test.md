@@ -1,1 +1,0 @@
-Begin by finding the characteristic polynomial of the matrix A. This is obtained by calculating the determinant of A - λI, where λ is a scalar (the eigenvalue) and I is the identity matrix of the same size as A.
