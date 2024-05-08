@@ -146,7 +146,7 @@ NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the fi
 Above is an example of a portfolio of 5 assets consisting of bank stocks, tech stocks, energy stocks, and precious metals, the same portfolio as in step 1.  we can see that all of the weights are positive, with The metals stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.png" 
         width="500" 
         height="50" />
 </p>
