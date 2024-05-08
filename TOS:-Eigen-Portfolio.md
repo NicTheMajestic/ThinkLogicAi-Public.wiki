@@ -160,7 +160,7 @@ The following is the steps in using this algorithm:
 Below is an example showcasing an event-weighted vector, the optimal portfolio, and the index. The first two pictures show the performance of the algorithm and the last picture shows that the optimization algorithm is switching between vectors when allocating all cash to one risk vector (eigen portfolio).  The user can try tweaking parameters to estimate performance.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/eg_port_optimal.png" 
         width="1000" 
         height="400" />
 </p>/
