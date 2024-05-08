@@ -166,18 +166,17 @@ Additionally, we examine the direction of weights on the other significant eigen
 
 Below we analyze the portfolio of 5 stocks listed above.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of the last stock is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that this stock doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into this. 
 
-We can see that in the second vector stock 2 and stock 3 move move inverse to this risk factor where as  and TSLA move up.  One could 
-infer about this that this vector could represent a downturn in finance and oil sectors while there is a moderate increase in the tech sector and also a flight to some sort of safety with GLD.  
+We can see that in the second vector stock 2 and stock 3 move move inverse to this risk factor where as stock 1 and 4 move up.  One could infer about this that this vector could represent a downturn in these sectors while there is a moderate increase in the the other two sectors with a flight to safety in the last stock.  
 
-The third risk vector we can see that this appears to be a drop in the tech sector with moderate gains in finance and larger gains in the energy sector and also a flight to safety in GLD.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
+The third risk vector we can see that this appears to be a drop in stock 1 and 4 (which happen to be the same sector)  and moderate gains in stock 2 and 3 with a flight to safety in stock 5.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
-        width="1000" 
+        width="800" 
         height="200" />
 </p> 
 <p align="center">
-NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
+NOTE: Row 1 is eigenvector 1, row 2 is eigenvector 2, and row 3 is eigenvector 3.  Each column represents a stock. 
 </p>
 
 # *Additional Comments*
