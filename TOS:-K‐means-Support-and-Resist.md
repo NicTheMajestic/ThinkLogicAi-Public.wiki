@@ -108,3 +108,7 @@ Conversely, traders employing a continuation strategy wait for price to enter a 
 
 **Example 2**\
 This example shows a continuation entry along with a stop and two possible targets.  The trader would enter on a phase shift  and place a stop below the cluster standard deviation.  After entry the trader could take profits at target 1, or move the stop below the second cluster at target 1 and aim for target 2.Note: The clusters identified in this analysis are entirely out of sample, derived from data preceding the current analysis. This signifies that the price may exhibit pivot behavior around these identified areas, extrapolated from training on data not encompassed in the current trading dataset, thereby instilling confidence in the trader due to the genuine out-of-sample testing nature of the analysis.
+
+
+# *Additional Comments*
+This indicator is best used in combination with other indicators that indicate phase shifts around these support and resistance areas.  Combine this indicator with [Grail Quest AI]().
