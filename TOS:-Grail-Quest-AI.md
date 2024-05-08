@@ -8,6 +8,24 @@ The tool's emphasis on true out-of-sample performance during backtesting is cruc
 
 With its innovative, comprehensive, and unbiased approach, Grail Chaser sets itself apart, offering traders a sophisticated, adaptable, and reliable tool for making informed trading decisions.
 
+# **Algorithm Description**
+The K-Means algorithm is a clustering technique used in machine learning to partition a dataset into distinct groups, or clusters, based on similarity. It works by iteratively assigning data points to the nearest cluster centroid and then updating the centroids to the mean of the data points assigned to each cluster. This process continues until the centroids no longer change significantly or a specified number of iterations is reached. The result is a set of clusters where data points within the same cluster are more similar to each other than to those in other clusters, enabling pattern recognition and data segmentation for various analytical tasks.
+
+### **K-means Distance Metrics**
+
+**1. Euclidean Distance**
+
+- Simplicity and Intuitiveness: Euclidean distance is straightforward and easy to understand. It measures the straight-line distance between two points in a multidimensional space, which aligns with our intuitive understanding of distance in Euclidean geometry.
+
+- Euclidean Distance = $\sqrt{{(x_2 - x_1)^2 + (y_2 - y_1)^2 + \ldots + (z_2 - z_1)^2}}$
+
+**2. Lorentzian Distance**
+
+- Suitable for Non-Euclidean Spaces: The Lorentzian distance is particularly useful in non-Euclidean spaces, such as hyperbolic geometry or space time in physics. Unlike the Euclidean distance, which assumes a flat geometry, the Lorentzian distance accounts for the curvature or hyperbolic nature of the space. It allows for accurate distance calculations in these specialized spaces.
+
+- Lorentzian Distance = $\log(1 + |x_2 - x_1| + |y_2 - y_1| + \ldots + |z_2 - z_1|)$
+
+
 # *User Settings*
 <p align="center">
 <img src="
