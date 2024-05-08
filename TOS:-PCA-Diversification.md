@@ -172,7 +172,7 @@ infer about this that this vector could represent a downturn in finance and oil 
 The third risk vector we can see that this appears to be a drop in the tech sector with moderate gains in finance and larger gains in the energy sector and also a flight to safety in GLD.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_3.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
         width="1040" 
         height="35" />
 </p> 
