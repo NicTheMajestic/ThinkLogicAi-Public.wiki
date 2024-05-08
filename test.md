@@ -1,1 +1,1 @@
-For each eigenvalue \(\lambda_i\), set up the equation \((A - \lambda_i I) \mathbf{v} = \mathbf{0}\), where \(\mathbf{v}\) is the eigenvector corresponding to \(\lambda_i\).
+Begin by finding the characteristic polynomial of the matrix A. This is obtained by calculating the determinant of A - λI, where λ is a scalar (the eigenvalue) and I is the identity matrix of the same size as A.
