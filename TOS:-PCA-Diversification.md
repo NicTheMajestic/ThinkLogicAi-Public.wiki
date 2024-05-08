@@ -143,7 +143,7 @@ NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the fi
 
 
 
-Above is an example of a portfolio of 5 assets consisting of bank stocks, tech stocks, energy stocks, and precious metals, the same portfolio as in step 1.  we can see that all of the weights are positive, with The metals stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
+Above is an example of a portfolio of 5 assets.  we can see that all of the weights are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.png" 
@@ -156,7 +156,7 @@ NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the fi
 
 
 
-In this example above we have switched a precision metal for an inverse index ETF.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
+In this example above we have switched the last stock with an inverse ETF.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
 
 ### **Maximum Eigenvector Loadings**
 
@@ -164,9 +164,9 @@ In the final stage of eigen portfolio construction, we focus on each asset's hig
 
 Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
 
-Below we analyze the portfolio of 5 stocks listed above.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of the metal stock is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that metals stock doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into this. 
+Below we analyze the portfolio of 5 stocks listed above.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of the last stock is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that this stock doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into this. 
 
-We can see that in the second vector stock 1 and stock 2 move move inverse to this risk factor where as  and TSLA move up.  One could 
+We can see that in the second vector stock 2 and stock 3 move move inverse to this risk factor where as  and TSLA move up.  One could 
 infer about this that this vector could represent a downturn in finance and oil sectors while there is a moderate increase in the tech sector and also a flight to some sort of safety with GLD.  
 
 The third risk vector we can see that this appears to be a drop in the tech sector with moderate gains in finance and larger gains in the energy sector and also a flight to safety in GLD.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
