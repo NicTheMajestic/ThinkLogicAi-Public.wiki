@@ -174,7 +174,7 @@ The third risk vector we can see that this appears to be a drop in the tech sect
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
         width="1040" 
-        height="35" />
+        height="500" />
 </p> 
 <p align="center">
 NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
