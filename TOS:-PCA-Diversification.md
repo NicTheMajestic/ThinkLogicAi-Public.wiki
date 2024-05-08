@@ -172,8 +172,8 @@ The third risk vector we can see that this appears to be a drop in stock 1 and 4
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
-        width="800" 
-        height="200" />
+        width="600" 
+        height="150" />
 </p> 
 <p align="center">
 NOTE: Row 1 is eigenvector 1, row 2 is eigenvector 2, and row 3 is eigenvector 3.  Each column represents a stock. 
