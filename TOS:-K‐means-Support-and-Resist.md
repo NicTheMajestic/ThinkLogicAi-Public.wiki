@@ -39,6 +39,8 @@ The number of clusters to choose from.  A good thing to remember is longer time 
 
 Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  This section will identify settings to reduce errors and how to resolve them when they appear.
 
+NOTE: chart setting should have an expansion area of a minimum of 10 bars to the right on expansion area under time axis in chart settings.
+
 
 ## **Chart Error (Exclamation Point)**:
    - Results from too many iterations due to a high lookback setting, causing the chart to fail to run or load properly.  This will appear as an 
