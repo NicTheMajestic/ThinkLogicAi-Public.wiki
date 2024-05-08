@@ -111,4 +111,4 @@ This example shows a continuation entry along with a stop and two possible targe
 
 
 # *Additional Comments*
-This indicator is best used in combination with other indicators that indicate phase shifts around these support and resistance areas.  Combine this indicator with [Grail Quest AI]().
+This indicator is best used in combination with other indicators that indicate phase shifts around these support and resistance areas.  Combine this indicator with [Grail Quest AI](https://github.com/NicTheMajestic/ThinkLogicAi-Public/wiki/TOS:-Grail-Quest-AI).
