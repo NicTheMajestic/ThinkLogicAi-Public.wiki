@@ -93,7 +93,7 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 Here we explain this chart:
 
-***Eigenvalues**
+***Eigenvalues***
 These are the individual eigenvalues for each eigenvector.  A larger eigenvalue indicates that this eigenvector has more variance.
 
 ***Variability***
