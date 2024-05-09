@@ -136,7 +136,7 @@ Dark green cells can be positive or negative (just look at the number).  Dark gr
 Above is an example of a portfolio of 11 sector ETF's.  we can see that all of the weights are positive on the first eigenvector are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/inv_port.JPG" 
         width="500" 
         height="800" />
 </p>
