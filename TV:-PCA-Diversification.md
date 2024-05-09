@@ -66,6 +66,8 @@ In PCA analysis, the choice between using covariance or correlation matrices has
 Overall, the choice between covariance and correlation matrices depends on the specific characteristics of the dataset and the goals of the analysis. Correlation matrices are often preferred in PCA analysis, particularly for financial data, due to their ability to standardize variables and provide interpretable results regardless of scale differences among variables.
 
 The covariance matrix is preferred in PCA analysis when the scale and magnitude of variables are uniform and when the analysis does not require standardization for interpretability or comparison purposes. It's also suitable when the focus is on understanding the absolute magnitude of variability in the dataset.
+### *Total Variance Explained*
+We use this cut off to give a ranking to the investment portfolio.  This relates to how many eigenvectors (risk factors) it takes to explain this amount of variance.  The default of 75% is the preferred method.
 
 # *Chart Settings*
 This algorithm was built for higher time frames (daily bars).  Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  
@@ -89,7 +91,23 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
         height="200" />
 </p>
 
-The image above shows the label of a portfolio of 11 assets one from each sector.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more or less assets (Currently we only support a 11 asset portfolio).  Comparing portfolios of diversification this way can inform the investor if having a larger basket actually adds value in diversifying risk.  If we were to compare a basket of 5 assets to a basket of our 11 assets and find that the normalized rank is higher then one could assume the basket with less assets spread more around different risk factors indicating a more well diversified portfolio.
+Here we explain this chart:
+***Eigenvalues**
+These are the individual eigenvalues for each eigenvector.  A larger eigenvalue indicates that this eigenvector has more variance.
+
+***Variability***
+These show how much variance that individual eigenvector contributes to the overall variance for the entire portfolio.
+
+***Cumulative***
+This is used in ranking.  We cumulate the variability on each eigenvector and when this number is greater than or equal to the user defined variance explained, this cell will be red. 
+
+***Diversification Rank***
+How many eigenvectors it takes to explain the user defined variance cut off.  A higher rank indicates a more diversified portfolio.
+
+***Normalized Diversification Rank***
+This just normalizes the rank to total assets (eigenvectors).  So in our example here this is 2/11 which is used in portfolio comparisons to other portfolios which contain more or less assets.
+
+The above example indicates a rank of 2 and a normalized rank of 18.2 indicating a portfolio that is not well diversified.  To diversify this portfolio we would want to add assets or change them with a goal of getting our diversification rank up.
 
 
 ### **First Eigenvector Loadings**
