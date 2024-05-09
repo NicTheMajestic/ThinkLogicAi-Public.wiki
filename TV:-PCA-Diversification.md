@@ -29,3 +29,12 @@ Below is an example of what eigenvectors are.  Principal components is just the 
         width="800" 
         height="400" />
 </p>
+
+# *User Settings*
+</p>
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_explain.png" 
+        width="800" 
+        height="400" />
+</p>
+
