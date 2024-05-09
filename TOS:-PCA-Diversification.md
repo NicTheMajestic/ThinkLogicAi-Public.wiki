@@ -1,6 +1,6 @@
 # *Description*
 
-Introducing the very first accurately coded machine learning code in ThinkScript! This groundbreaking tool, known as eigen portfolios, offers a simple yet powerful way for non-technical folks to understand their portfolio diversification. Imagine it as a sort of compass guiding you through the complexities of investing.
+Introducing the very first accurately coded machine learning code in ThinkScript! This groundbreaking tool, known as PCA Diversification, offers a simple yet powerful way for non-technical folks to understand their portfolio diversification. Imagine it as a sort of compass guiding you through the complexities of investing.
 
 So, what are eigen portfolios? They're like a map that shows you how different stocks in your portfolio move together. This map is created by analyzing historical data using a technique called principal component analysis, or PCA for short. Through this analysis, eigen portfolios reveal which stocks share similar risk exposures – think of it as identifying which stocks tend to rise and fall together.
 
