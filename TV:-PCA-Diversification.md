@@ -84,24 +84,21 @@ Each risk factor, represented by an eigenvector in our portfolio, encapsulates a
 In our analysis, we examine how many eigenvectors (risk factors) are required to explain a user-defined amount of variance, typically around 75%. This metric serves as a gauge for portfolio diversification, as it indicates the extent to which the portfolio's risk is spread across multiple sources. A portfolio that requires more eigenvectors to explain the same amount of variance is considered more diversified because its assets are not predominantly explained by a single risk factor. By prioritizing assets that contribute to diversification across multiple eigenvectors, investors can construct portfolios that are better insulated against specific market movements and better positioned to weather a variety of economic conditions.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/cum_var_1.JPG" 
         width="400" 
         height="50" />
 </p>
 
-The image above shows the label of a portfolio of 11 assets one from each sector.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
+The image above shows the label of a portfolio of 11 assets one from each sector.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more or less assets (Currently we only support a 11 asset portfolio).  Comparing portfolios of diversification this way can inform the investor if having a larger basket actually adds value in diversifying risk.  If we were to compare a basket of 5 assets to a basket of our 11 assets and find that the normalized rank is higher then one could assume the basket with less assets spread more around different risk factors indicating a more well diversified portfolio.
 
 
 ### **First Eigenvector Loadings**
 Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/div_port_1_green.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
         width="500" 
         height="50" />
-</p>
-<p align="center">
-NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
 </p>
 
 
