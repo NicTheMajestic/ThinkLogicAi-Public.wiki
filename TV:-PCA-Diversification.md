@@ -85,8 +85,8 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/cum_var_1.JPG" 
-        width="500" 
-        height="300" />
+        width="600" 
+        height="200" />
 </p>
 
 The image above shows the label of a portfolio of 11 assets one from each sector.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more or less assets (Currently we only support a 11 asset portfolio).  Comparing portfolios of diversification this way can inform the investor if having a larger basket actually adds value in diversifying risk.  If we were to compare a basket of 5 assets to a basket of our 11 assets and find that the normalized rank is higher then one could assume the basket with less assets spread more around different risk factors indicating a more well diversified portfolio.
