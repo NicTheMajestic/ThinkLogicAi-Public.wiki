@@ -125,12 +125,9 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 Above is an example of a portfolio of 5 assets.  we can see that all of the weights are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.png" 
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
         width="500" 
         height="50" />
-</p>
-<p align="center">
-NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
 </p>
 
 
