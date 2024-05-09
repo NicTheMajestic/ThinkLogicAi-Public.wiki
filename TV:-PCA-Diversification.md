@@ -71,3 +71,73 @@ The covariance matrix is preferred in PCA analysis when the scale and magnitude 
 This algorithm was built for higher time frames (daily bars).  Implementing this algorithm requires a lot of computational power.  Load times could take awhile and there is a minimum of certain chart settings that are needed.  
 
 
+# *Usage*
+
+To use this algorithm for diversification of a portfolio, we focus on 3 main tasks.  Diversification rank, eigenvector loading weight, and weight direction on the first vector.  Before we focus on these 3 main tasks, we need to understand what each eigenvector represents and why this method of diversification is preferable.
+
+### **Eigen Portfolios**
+In eigen portfolio analysis, each eigenvector is numbered in descending order based on the variance it contributes to the overall variance explained. This numbering reflects the extent to which each eigenvector captures the variability present in the dataset. Eigenvectors are treated as different risk factors, and by numbering them according to their variance contribution, we gain insight into the relative importance of each risk factor within the portfolio's risk profile.
+
+Each risk factor, represented by an eigenvector in our portfolio, encapsulates a certain aspect of risk. However, precisely defining each risk factor beyond the first eigenvector can be challenging. Typically, the first eigenvector is associated with market risk and correlates strongly with overall market movements. Subsequent eigenvectors represent additional risk factors, but their specific nature is less clear. Despite this ambiguity, it's crucial to note that each eigenvector is uncorrelated with another, meaning they capture distinct sources of risk. This independence ensures that each risk factor contributes uniquely to the portfolio's overall risk profile, providing a comprehensive perspective on diversification.
+
+### **Diversification Rank**
+In our analysis, we examine how many eigenvectors (risk factors) are required to explain a user-defined amount of variance, typically around 75%. This metric serves as a gauge for portfolio diversification, as it indicates the extent to which the portfolio's risk is spread across multiple sources. A portfolio that requires more eigenvectors to explain the same amount of variance is considered more diversified because its assets are not predominantly explained by a single risk factor. By prioritizing assets that contribute to diversification across multiple eigenvectors, investors can construct portfolios that are better insulated against specific market movements and better positioned to weather a variety of economic conditions.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/pca_div_port_1.png" 
+        width="400" 
+        height="50" />
+</p>
+
+The image above shows the label of a portfolio of 11 assets one from each sector.  We can see the rank is 3, which indicates it takes 3 eigenvectors to explain at least 75% of the overall portfolio risk variance.  When we look at constructing different portfolios this is the first thing to look at.  A normalized rank is a way to compare this portfolio to other portfolios with more assets (Currently we only support a 5 asset portfolio).
+
+
+### **First Eigenvector Loadings**
+Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/div_port_1_green.png" 
+        width="500" 
+        height="50" />
+</p>
+<p align="center">
+NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
+</p>
+
+
+
+Above is an example of a portfolio of 5 assets.  we can see that all of the weights are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/port_1_inv.png" 
+        width="500" 
+        height="50" />
+</p>
+<p align="center">
+NOTE: Symbol: 1 = wt would be read as the correlation of this symbol with the first eigen vector.  
+</p>
+
+
+
+In this example above we have switched the last stock with an inverse ETF.  We can see that the label switches to a negative weight loading indicating that it moves inverse to the first eigenvector.  When constructing portfolios we typically don't want to see one of our stocks moving inverse to the market but this can be up to the investor depending on if they would like to be long or short in their portfolios.
+
+### **Maximum Eigenvector Loadings**
+
+In the final stage of eigen portfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market downturn.
+
+Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
+
+Below we analyze the portfolio of 5 stocks listed above.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of the last stock is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that this stock doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into this. 
+
+We can see that in the second vector stock 2 and stock 3 move move inverse to this risk factor where as stock 1 and 4 move up.  One could infer about this that this vector could represent a downturn in these sectors while there is a moderate increase in the the other two sectors with a flight to safety in the last stock.  
+
+The third risk vector we can see that this appears to be a drop in stock 1 and 4 (which happen to be the same sector)  and moderate gains in stock 2 and 3 with a flight to safety in stock 5.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
+
+<p align="center">
+<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
+        width="600" 
+        height="150" />
+</p> 
+<p align="center">
+NOTE: Row 1 is eigenvector 1, row 2 is eigenvector 2, and row 3 is eigenvector 3.  Each column represents a stock. 
+</p>
