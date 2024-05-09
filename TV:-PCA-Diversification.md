@@ -116,7 +116,7 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
-        width="1000" 
+        width="600" 
         height="800" />
 </p>
 
