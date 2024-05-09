@@ -38,3 +38,11 @@ Below is an example of what eigenvectors are.  Principal components is just the 
         height="750" />
 </p>
 
+### *Symbol 1 through 11*
+Input the Stock ticker symbol here for a total of 11 symbols.
+
+### *The amount to train on*
+The data to calculate the covariance or correlation matrix on.
+
+### *Covariance or correlation*
+
