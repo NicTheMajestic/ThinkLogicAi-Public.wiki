@@ -116,7 +116,7 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
-        width="600" 
+        width="500" 
         height="800" />
 </p>
 
@@ -126,8 +126,8 @@ Above is an example of a portfolio of 5 assets.  we can see that all of the weig
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
-        width="800" 
-        height="600" />
+        width="500" 
+        height="800" />
 </p>
 
 
