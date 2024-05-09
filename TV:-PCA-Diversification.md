@@ -87,11 +87,12 @@ In our analysis, we examine how many eigenvectors (risk factors) are required to
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/cum_var_1.JPG" 
-        width="600" 
-        height="200" />
+        width="800" 
+        height="300" />
 </p>
 
 Here we explain this chart:
+
 ***Eigenvalues**
 These are the individual eigenvalues for each eigenvector.  A larger eigenvalue indicates that this eigenvector has more variance.
 
