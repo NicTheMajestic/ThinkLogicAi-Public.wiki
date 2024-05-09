@@ -147,21 +147,10 @@ In this example above we have switched the last stock with an inverse ETF.  We c
 
 ### **Maximum Eigenvector Loadings**
 
-In the final stage of eigen portfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market downturn.
+In the final stage of eigen portfolio construction, we focus on each asset's highest loading across different risk vectors. By identifying the risk vector with the highest loading for each asset, we gain insight into how that asset responds to specific sources of risk. For instance, if an asset has a relatively small weight vector on the first eigenvector (representing market risk) compared to other assets but exhibits a higher loading on another factor, it suggests that the asset may not move significantly with the market but could experience larger movements during events affecting other sources of risk, such as a market shocks in the financial sector, or interest rate movements jolting highly debt sensitive sectors like tech.
 
 Additionally, we examine the direction of weights on the other significant eigenvectors (risk factors) to understand how assets move in response to these factors. Analyzing these directions provides further clarity on how assets behave in relation to specific risk factors beyond market movements. This comprehensive assessment enables investors to construct eigen portfolios that are tailored to their risk preferences and investment objectives, effectively managing exposure to various sources of risk while optimizing portfolio performance.
 
-Below we analyze the portfolio of 5 stocks listed above.  Using the prior analysis we see the diversification Rank here is 3 indicating that to explain 75% of portfolio variance of risk factors we need the first 3 eigenvectors.  The first thing we notice is that the maximum absolute value of the last stock is on the second risk factor but also is similar to the third risk factor with both around .68 and only .09 on the first risk factor.  This would imply that this stock doesn't increase very high with the overall market variance however during times of market stress (this will be explained next) for the second and third vectors, that investors move into this. 
+# *Additional Comments*
+We currently only support 11 stocks, however in our opinion this should be enough.  In the future we plan to make this adaptive to decrease the basket size to optimize better baskets.
 
-We can see that in the second vector stock 2 and stock 3 move move inverse to this risk factor where as stock 1 and 4 move up.  One could infer about this that this vector could represent a downturn in these sectors while there is a moderate increase in the the other two sectors with a flight to safety in the last stock.  
-
-The third risk vector we can see that this appears to be a drop in stock 1 and 4 (which happen to be the same sector)  and moderate gains in stock 2 and 3 with a flight to safety in stock 5.  For this portfolio we would determine that there are some risk exposures here that the portfolio is exposed to but overall has some good diversity.
-
-<p align="center">
-<img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/full_port.JPG" 
-        width="600" 
-        height="150" />
-</p> 
-<p align="center">
-NOTE: Row 1 is eigenvector 1, row 2 is eigenvector 2, and row 3 is eigenvector 3.  Each column represents a stock. 
-</p>
