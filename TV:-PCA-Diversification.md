@@ -126,8 +126,8 @@ Above is an example of a portfolio of 5 assets.  we can see that all of the weig
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
-        width="500" 
-        height="50" />
+        width="800" 
+        height="600" />
 </p>
 
 
