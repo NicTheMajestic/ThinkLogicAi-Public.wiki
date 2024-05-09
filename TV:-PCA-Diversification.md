@@ -114,6 +114,17 @@ The above example indicates a rank of 2 and a normalized rank of 18.2 indicating
 ### **First Eigenvector Loadings**
 Factor loadings are commonly interpreted as correlations to each eigenvector in eigen portfolio analysis. These loadings quantify the extent to which each asset contributes to the risk captured by a particular eigenvector. A high factor loading indicates a strong correlation between the asset's returns and the movements captured by the corresponding eigenvector, while a low loading suggests a weaker correlation. By viewing factor loadings as correlations, investors can assess how individual assets align with different sources of risk in the portfolio. This understanding helps in portfolio construction and risk management by identifying assets that may contribute more or less to specific risk factors.
 
+Below is a few charts that show the eigenvector matrix.  We explain how to interpret it here:
+
+***Light Green cell**
+A light green cell indicates a positive weight loading. Weight are seen as how that stock (the row name) relates to that eigenvector (the column its in).  A large positive number indicates a strong positive relationship with that risk factor (eigen vector)
+
+***Light Red Cell**
+similar to the light green cell except inverse.
+
+***Dark Green Cell***
+Dark green cells can be positive or negative (just look at the number).  Dark green cells indicate which risk factor (eigenvector) the stock has a highest absolute loading on.  For example in the picture below XLY (first row) has a highest absolute loading on the 3rd eigenvector.
+
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
         width="500" 
@@ -122,7 +133,7 @@ Factor loadings are commonly interpreted as correlations to each eigenvector in 
 
 
 
-Above is an example of a portfolio of 5 assets.  we can see that all of the weights are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
+Above is an example of a portfolio of 11 sector ETF's.  we can see that all of the weights are positive on the first eigenvector are positive, with The last stock being the smallest weight.  We would interpret this as all of the assets have a positive correlation with the first eigenvector.  This would indicate that all of these assets typically move in positive relationship with the market given that the first eigenvector represents market variance.  
 
 <p align="center">
 <img src="https://github.com/NicTheMajestic/ThinkLogicAi-Public/blob/main/tv/ev_mat.JPG" 
